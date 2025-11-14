@@ -1,0 +1,1421 @@
+{
+  "options": {
+    "paths": {
+      "root": "/data",
+      "mbtiles": "/data"
+    }
+  },
+  "data": {
+    "8000_rdocal_merged": {
+      "mbtiles": "8000/RDOCAL_merged.mbtiles"
+    }
+,
+    "8000_prdare_merged": {
+      "mbtiles": "8000/PRDARE_merged.mbtiles"
+    }
+,
+    "8000_soundg_merged": {
+      "mbtiles": "8000/SOUNDG_merged.mbtiles"
+    }
+,
+    "8000_hrbare_merged": {
+      "mbtiles": "8000/HRBARE_merged.mbtiles"
+    }
+,
+    "8000_wedklp_merged": {
+      "mbtiles": "8000/WEDKLP_merged.mbtiles"
+    }
+,
+    "8000_fogsig_merged": {
+      "mbtiles": "8000/FOGSIG_merged.mbtiles"
+    }
+,
+    "8000_bcnspp_merged": {
+      "mbtiles": "8000/BCNSPP_merged.mbtiles"
+    }
+,
+    "8000_flodoc_merged": {
+      "mbtiles": "8000/FLODOC_merged.mbtiles"
+    }
+,
+    "8000_feryrt_merged": {
+      "mbtiles": "8000/FERYRT_merged.mbtiles"
+    }
+,
+    "8000_ts_feb_merged": {
+      "mbtiles": "8000/TS_FEB_merged.mbtiles"
+    }
+,
+    "8000_boycar_merged": {
+      "mbtiles": "8000/BOYCAR_merged.mbtiles"
+    }
+,
+    "8000_siltnk_merged": {
+      "mbtiles": "8000/SILTNK_merged.mbtiles"
+    }
+,
+    "8000_cblsub_merged": {
+      "mbtiles": "8000/CBLSUB_merged.mbtiles"
+    }
+,
+    "8000_coalne_merged": {
+      "mbtiles": "8000/COALNE_merged.mbtiles"
+    }
+,
+    "8000_roadwy_merged": {
+      "mbtiles": "8000/ROADWY_merged.mbtiles"
+    }
+,
+    "8000_fnclne_merged": {
+      "mbtiles": "8000/FNCLNE_merged.mbtiles"
+    }
+,
+    "8000_magvar_merged": {
+      "mbtiles": "8000/MAGVAR_merged.mbtiles"
+    }
+,
+    "8000_railwy_merged": {
+      "mbtiles": "8000/RAILWY_merged.mbtiles"
+    }
+,
+    "8000_sistat_merged": {
+      "mbtiles": "8000/SISTAT_merged.mbtiles"
+    }
+,
+    "8000_cblare_merged": {
+      "mbtiles": "8000/CBLARE_merged.mbtiles"
+    }
+,
+    "8000_unsare_merged": {
+      "mbtiles": "8000/UNSARE_merged.mbtiles"
+    }
+,
+    "8000_buisgl_merged": {
+      "mbtiles": "8000/BUISGL_merged.mbtiles"
+    }
+,
+    "8000_bridge_merged": {
+      "mbtiles": "8000/BRIDGE_merged.mbtiles"
+    }
+,
+    "8000_dykcon_merged": {
+      "mbtiles": "8000/DYKCON_merged.mbtiles"
+    }
+,
+    "8000_achare_merged": {
+      "mbtiles": "8000/ACHARE_merged.mbtiles"
+    }
+,
+    "8000_lndmrk_merged": {
+      "mbtiles": "8000/LNDMRK_merged.mbtiles"
+    }
+,
+    "8000_sbdare_merged": {
+      "mbtiles": "8000/SBDARE_merged.mbtiles"
+    }
+,
+    "8000_berths_merged": {
+      "mbtiles": "8000/BERTHS_merged.mbtiles"
+    }
+,
+    "8000_m_nsys_merged": {
+      "mbtiles": "8000/M_NSYS_merged.mbtiles"
+    }
+,
+    "8000_boylat_merged": {
+      "mbtiles": "8000/BOYLAT_merged.mbtiles"
+    }
+,
+    "8000_resare_merged": {
+      "mbtiles": "8000/RESARE_merged.mbtiles"
+    }
+,
+    "8000_ctnare_merged": {
+      "mbtiles": "8000/CTNARE_merged.mbtiles"
+    }
+,
+    "8000_ponton_merged": {
+      "mbtiles": "8000/PONTON_merged.mbtiles"
+    }
+,
+    "8000_lndare_merged": {
+      "mbtiles": "8000/LNDARE_merged.mbtiles"
+    }
+,
+    "8000_slcons_merged": {
+      "mbtiles": "8000/SLCONS_merged.mbtiles"
+    }
+,
+    "8000_buaare_merged": {
+      "mbtiles": "8000/BUAARE_merged.mbtiles"
+    }
+,
+    "8000_tunnel_merged": {
+      "mbtiles": "8000/TUNNEL_merged.mbtiles"
+    }
+,
+    "8000_rectrc_merged": {
+      "mbtiles": "8000/RECTRC_merged.mbtiles"
+    }
+,
+    "8000_rtpbcn_merged": {
+      "mbtiles": "8000/RTPBCN_merged.mbtiles"
+    }
+,
+    "8000_fairwy_merged": {
+      "mbtiles": "8000/FAIRWY_merged.mbtiles"
+    }
+,
+    "8000_boyspp_merged": {
+      "mbtiles": "8000/BOYSPP_merged.mbtiles"
+    }
+,
+    "8000_m_qual_merged": {
+      "mbtiles": "8000/M_QUAL_merged.mbtiles"
+    }
+,
+    "8000_depcnt_merged": {
+      "mbtiles": "8000/DEPCNT_merged.mbtiles"
+    }
+,
+    "8000_sistaw_merged": {
+      "mbtiles": "8000/SISTAW_merged.mbtiles"
+    }
+,
+    "8000_morfac_merged": {
+      "mbtiles": "8000/MORFAC_merged.mbtiles"
+    }
+,
+    "8000_wrecks_merged": {
+      "mbtiles": "8000/WRECKS_merged.mbtiles"
+    }
+,
+    "8000_seaare_merged": {
+      "mbtiles": "8000/SEAARE_merged.mbtiles"
+    }
+,
+    "8000_rivers_merged": {
+      "mbtiles": "8000/RIVERS_merged.mbtiles"
+    }
+,
+    "8000_m_covr_merged": {
+      "mbtiles": "8000/M_COVR_merged.mbtiles"
+    }
+,
+    "8000_uwtroc_merged": {
+      "mbtiles": "8000/UWTROC_merged.mbtiles"
+    }
+,
+    "8000_navlne_merged": {
+      "mbtiles": "8000/NAVLNE_merged.mbtiles"
+    }
+,
+    "8000_depare_merged": {
+      "mbtiles": "8000/DEPARE_merged.mbtiles"
+    }
+,
+    "8000_drydoc_merged": {
+      "mbtiles": "8000/DRYDOC_merged.mbtiles"
+    }
+,
+    "8000_slotop_merged": {
+      "mbtiles": "8000/SLOTOP_merged.mbtiles"
+    }
+,
+    "8000_lights_merged": {
+      "mbtiles": "8000/LIGHTS_merged.mbtiles"
+    }
+,
+    "8000_gatcon_merged": {
+      "mbtiles": "8000/GATCON_merged.mbtiles"
+    }
+,
+    "8000_lndelv_merged": {
+      "mbtiles": "8000/LNDELV_merged.mbtiles"
+    }
+,
+    "8000_lakare_merged": {
+      "mbtiles": "8000/LAKARE_merged.mbtiles"
+    }
+,
+    "8000_obstrn_merged": {
+      "mbtiles": "8000/OBSTRN_merged.mbtiles"
+    }
+,
+    "8000_ofsplf_merged": {
+      "mbtiles": "8000/OFSPLF_merged.mbtiles"
+    }
+,
+    "8000_topmar_merged": {
+      "mbtiles": "8000/TOPMAR_merged.mbtiles"
+    }
+,
+    "8000_lndrgn_merged": {
+      "mbtiles": "8000/LNDRGN_merged.mbtiles"
+    }
+,
+    "8000_bcnlat_merged": {
+      "mbtiles": "8000/BCNLAT_merged.mbtiles"
+    }
+,
+    "12000_prdare_merged": {
+      "mbtiles": "12000/PRDARE_merged.mbtiles"
+    }
+,
+    "12000_soundg_merged": {
+      "mbtiles": "12000/SOUNDG_merged.mbtiles"
+    }
+,
+    "12000_hrbare_merged": {
+      "mbtiles": "12000/HRBARE_merged.mbtiles"
+    }
+,
+    "12000_bcnspp_merged": {
+      "mbtiles": "12000/BCNSPP_merged.mbtiles"
+    }
+,
+    "12000_pilbop_merged": {
+      "mbtiles": "12000/PILBOP_merged.mbtiles"
+    }
+,
+    "12000_ts_feb_merged": {
+      "mbtiles": "12000/TS_FEB_merged.mbtiles"
+    }
+,
+    "12000_boycar_merged": {
+      "mbtiles": "12000/BOYCAR_merged.mbtiles"
+    }
+,
+    "12000_coalne_merged": {
+      "mbtiles": "12000/COALNE_merged.mbtiles"
+    }
+,
+    "12000_roadwy_merged": {
+      "mbtiles": "12000/ROADWY_merged.mbtiles"
+    }
+,
+    "12000_fnclne_merged": {
+      "mbtiles": "12000/FNCLNE_merged.mbtiles"
+    }
+,
+    "12000_magvar_merged": {
+      "mbtiles": "12000/MAGVAR_merged.mbtiles"
+    }
+,
+    "12000_railwy_merged": {
+      "mbtiles": "12000/RAILWY_merged.mbtiles"
+    }
+,
+    "12000_buisgl_merged": {
+      "mbtiles": "12000/BUISGL_merged.mbtiles"
+    }
+,
+    "12000_bridge_merged": {
+      "mbtiles": "12000/BRIDGE_merged.mbtiles"
+    }
+,
+    "12000_dykcon_merged": {
+      "mbtiles": "12000/DYKCON_merged.mbtiles"
+    }
+,
+    "12000_lndmrk_merged": {
+      "mbtiles": "12000/LNDMRK_merged.mbtiles"
+    }
+,
+    "12000_sbdare_merged": {
+      "mbtiles": "12000/SBDARE_merged.mbtiles"
+    }
+,
+    "12000_berths_merged": {
+      "mbtiles": "12000/BERTHS_merged.mbtiles"
+    }
+,
+    "12000_m_nsys_merged": {
+      "mbtiles": "12000/M_NSYS_merged.mbtiles"
+    }
+,
+    "12000_boylat_merged": {
+      "mbtiles": "12000/BOYLAT_merged.mbtiles"
+    }
+,
+    "12000_resare_merged": {
+      "mbtiles": "12000/RESARE_merged.mbtiles"
+    }
+,
+    "12000_ctnare_merged": {
+      "mbtiles": "12000/CTNARE_merged.mbtiles"
+    }
+,
+    "12000_ponton_merged": {
+      "mbtiles": "12000/PONTON_merged.mbtiles"
+    }
+,
+    "12000_lndare_merged": {
+      "mbtiles": "12000/LNDARE_merged.mbtiles"
+    }
+,
+    "12000_slcons_merged": {
+      "mbtiles": "12000/SLCONS_merged.mbtiles"
+    }
+,
+    "12000_buaare_merged": {
+      "mbtiles": "12000/BUAARE_merged.mbtiles"
+    }
+,
+    "12000_rectrc_merged": {
+      "mbtiles": "12000/RECTRC_merged.mbtiles"
+    }
+,
+    "12000_fairwy_merged": {
+      "mbtiles": "12000/FAIRWY_merged.mbtiles"
+    }
+,
+    "12000_boyspp_merged": {
+      "mbtiles": "12000/BOYSPP_merged.mbtiles"
+    }
+,
+    "12000_m_qual_merged": {
+      "mbtiles": "12000/M_QUAL_merged.mbtiles"
+    }
+,
+    "12000_depcnt_merged": {
+      "mbtiles": "12000/DEPCNT_merged.mbtiles"
+    }
+,
+    "12000_sistaw_merged": {
+      "mbtiles": "12000/SISTAW_merged.mbtiles"
+    }
+,
+    "12000_wrecks_merged": {
+      "mbtiles": "12000/WRECKS_merged.mbtiles"
+    }
+,
+    "12000_convyr_merged": {
+      "mbtiles": "12000/CONVYR_merged.mbtiles"
+    }
+,
+    "12000_seaare_merged": {
+      "mbtiles": "12000/SEAARE_merged.mbtiles"
+    }
+,
+    "12000_marcul_merged": {
+      "mbtiles": "12000/MARCUL_merged.mbtiles"
+    }
+,
+    "12000_rivers_merged": {
+      "mbtiles": "12000/RIVERS_merged.mbtiles"
+    }
+,
+    "12000_bcncar_merged": {
+      "mbtiles": "12000/BCNCAR_merged.mbtiles"
+    }
+,
+    "12000_m_covr_merged": {
+      "mbtiles": "12000/M_COVR_merged.mbtiles"
+    }
+,
+    "12000_uwtroc_merged": {
+      "mbtiles": "12000/UWTROC_merged.mbtiles"
+    }
+,
+    "12000_navlne_merged": {
+      "mbtiles": "12000/NAVLNE_merged.mbtiles"
+    }
+,
+    "12000_depare_merged": {
+      "mbtiles": "12000/DEPARE_merged.mbtiles"
+    }
+,
+    "12000_drydoc_merged": {
+      "mbtiles": "12000/DRYDOC_merged.mbtiles"
+    }
+,
+    "12000_slotop_merged": {
+      "mbtiles": "12000/SLOTOP_merged.mbtiles"
+    }
+,
+    "12000_lights_merged": {
+      "mbtiles": "12000/LIGHTS_merged.mbtiles"
+    }
+,
+    "12000_lndelv_merged": {
+      "mbtiles": "12000/LNDELV_merged.mbtiles"
+    }
+,
+    "12000_lakare_merged": {
+      "mbtiles": "12000/LAKARE_merged.mbtiles"
+    }
+,
+    "12000_obstrn_merged": {
+      "mbtiles": "12000/OBSTRN_merged.mbtiles"
+    }
+,
+    "12000_topmar_merged": {
+      "mbtiles": "12000/TOPMAR_merged.mbtiles"
+    }
+,
+    "12000_lndrgn_merged": {
+      "mbtiles": "12000/LNDRGN_merged.mbtiles"
+    }
+,
+    "12000_bcnlat_merged": {
+      "mbtiles": "12000/BCNLAT_merged.mbtiles"
+    }
+,
+    "15000_soundg_merged": {
+      "mbtiles": "15000/SOUNDG_merged.mbtiles"
+    }
+,
+    "15000_bcnspp_merged": {
+      "mbtiles": "15000/BCNSPP_merged.mbtiles"
+    }
+,
+    "15000_ts_feb_merged": {
+      "mbtiles": "15000/TS_FEB_merged.mbtiles"
+    }
+,
+    "15000_boycar_merged": {
+      "mbtiles": "15000/BOYCAR_merged.mbtiles"
+    }
+,
+    "15000_cblsub_merged": {
+      "mbtiles": "15000/CBLSUB_merged.mbtiles"
+    }
+,
+    "15000_coalne_merged": {
+      "mbtiles": "15000/COALNE_merged.mbtiles"
+    }
+,
+    "15000_roadwy_merged": {
+      "mbtiles": "15000/ROADWY_merged.mbtiles"
+    }
+,
+    "15000_magvar_merged": {
+      "mbtiles": "15000/MAGVAR_merged.mbtiles"
+    }
+,
+    "15000_achare_merged": {
+      "mbtiles": "15000/ACHARE_merged.mbtiles"
+    }
+,
+    "15000_sbdare_merged": {
+      "mbtiles": "15000/SBDARE_merged.mbtiles"
+    }
+,
+    "15000_m_nsys_merged": {
+      "mbtiles": "15000/M_NSYS_merged.mbtiles"
+    }
+,
+    "15000_boylat_merged": {
+      "mbtiles": "15000/BOYLAT_merged.mbtiles"
+    }
+,
+    "15000_resare_merged": {
+      "mbtiles": "15000/RESARE_merged.mbtiles"
+    }
+,
+    "15000_lndare_merged": {
+      "mbtiles": "15000/LNDARE_merged.mbtiles"
+    }
+,
+    "15000_slcons_merged": {
+      "mbtiles": "15000/SLCONS_merged.mbtiles"
+    }
+,
+    "15000_buaare_merged": {
+      "mbtiles": "15000/BUAARE_merged.mbtiles"
+    }
+,
+    "15000_rtpbcn_merged": {
+      "mbtiles": "15000/RTPBCN_merged.mbtiles"
+    }
+,
+    "15000_m_qual_merged": {
+      "mbtiles": "15000/M_QUAL_merged.mbtiles"
+    }
+,
+    "15000_depcnt_merged": {
+      "mbtiles": "15000/DEPCNT_merged.mbtiles"
+    }
+,
+    "15000_seaare_merged": {
+      "mbtiles": "15000/SEAARE_merged.mbtiles"
+    }
+,
+    "15000_marcul_merged": {
+      "mbtiles": "15000/MARCUL_merged.mbtiles"
+    }
+,
+    "15000_bcncar_merged": {
+      "mbtiles": "15000/BCNCAR_merged.mbtiles"
+    }
+,
+    "15000_m_covr_merged": {
+      "mbtiles": "15000/M_COVR_merged.mbtiles"
+    }
+,
+    "15000_uwtroc_merged": {
+      "mbtiles": "15000/UWTROC_merged.mbtiles"
+    }
+,
+    "15000_depare_merged": {
+      "mbtiles": "15000/DEPARE_merged.mbtiles"
+    }
+,
+    "15000_m_npub_merged": {
+      "mbtiles": "15000/M_NPUB_merged.mbtiles"
+    }
+,
+    "15000_slotop_merged": {
+      "mbtiles": "15000/SLOTOP_merged.mbtiles"
+    }
+,
+    "15000_lights_merged": {
+      "mbtiles": "15000/LIGHTS_merged.mbtiles"
+    }
+,
+    "15000_lndelv_merged": {
+      "mbtiles": "15000/LNDELV_merged.mbtiles"
+    }
+,
+    "15000_lakare_merged": {
+      "mbtiles": "15000/LAKARE_merged.mbtiles"
+    }
+,
+    "15000_obstrn_merged": {
+      "mbtiles": "15000/OBSTRN_merged.mbtiles"
+    }
+,
+    "15000_topmar_merged": {
+      "mbtiles": "15000/TOPMAR_merged.mbtiles"
+    }
+,
+    "15000_lndrgn_merged": {
+      "mbtiles": "15000/LNDRGN_merged.mbtiles"
+    }
+,
+    "15000_bcnlat_merged": {
+      "mbtiles": "15000/BCNLAT_merged.mbtiles"
+    }
+,
+    "22000_rdocal_merged": {
+      "mbtiles": "22000/RDOCAL_merged.mbtiles"
+    }
+,
+    "22000_prdare_merged": {
+      "mbtiles": "22000/PRDARE_merged.mbtiles"
+    }
+,
+    "22000_soundg_merged": {
+      "mbtiles": "22000/SOUNDG_merged.mbtiles"
+    }
+,
+    "22000_hrbare_merged": {
+      "mbtiles": "22000/HRBARE_merged.mbtiles"
+    }
+,
+    "22000_wedklp_merged": {
+      "mbtiles": "22000/WEDKLP_merged.mbtiles"
+    }
+,
+    "22000_ts_pad_merged": {
+      "mbtiles": "22000/TS_PAD_merged.mbtiles"
+    }
+,
+    "22000_tsezne_merged": {
+      "mbtiles": "22000/TSEZNE_merged.mbtiles"
+    }
+,
+    "22000_fogsig_merged": {
+      "mbtiles": "22000/FOGSIG_merged.mbtiles"
+    }
+,
+    "22000_ospare_merged": {
+      "mbtiles": "22000/OSPARE_merged.mbtiles"
+    }
+,
+    "22000_tsslpt_merged": {
+      "mbtiles": "22000/TSSLPT_merged.mbtiles"
+    }
+,
+    "22000_tselne_merged": {
+      "mbtiles": "22000/TSELNE_merged.mbtiles"
+    }
+,
+    "22000_bcnspp_merged": {
+      "mbtiles": "22000/BCNSPP_merged.mbtiles"
+    }
+,
+    "22000_flodoc_merged": {
+      "mbtiles": "22000/FLODOC_merged.mbtiles"
+    }
+,
+    "22000_pilbop_merged": {
+      "mbtiles": "22000/PILBOP_merged.mbtiles"
+    }
+,
+    "22000_ts_feb_merged": {
+      "mbtiles": "22000/TS_FEB_merged.mbtiles"
+    }
+,
+    "22000_boycar_merged": {
+      "mbtiles": "22000/BOYCAR_merged.mbtiles"
+    }
+,
+    "22000_siltnk_merged": {
+      "mbtiles": "22000/SILTNK_merged.mbtiles"
+    }
+,
+    "22000_cblsub_merged": {
+      "mbtiles": "22000/CBLSUB_merged.mbtiles"
+    }
+,
+    "22000_coalne_merged": {
+      "mbtiles": "22000/COALNE_merged.mbtiles"
+    }
+,
+    "22000_roadwy_merged": {
+      "mbtiles": "22000/ROADWY_merged.mbtiles"
+    }
+,
+    "22000_fnclne_merged": {
+      "mbtiles": "22000/FNCLNE_merged.mbtiles"
+    }
+,
+    "22000_magvar_merged": {
+      "mbtiles": "22000/MAGVAR_merged.mbtiles"
+    }
+,
+    "22000_railwy_merged": {
+      "mbtiles": "22000/RAILWY_merged.mbtiles"
+    }
+,
+    "22000_sistat_merged": {
+      "mbtiles": "22000/SISTAT_merged.mbtiles"
+    }
+,
+    "22000_wattur_merged": {
+      "mbtiles": "22000/WATTUR_merged.mbtiles"
+    }
+,
+    "22000_cblare_merged": {
+      "mbtiles": "22000/CBLARE_merged.mbtiles"
+    }
+,
+    "22000_unsare_merged": {
+      "mbtiles": "22000/UNSARE_merged.mbtiles"
+    }
+,
+    "22000_buisgl_merged": {
+      "mbtiles": "22000/BUISGL_merged.mbtiles"
+    }
+,
+    "22000_bridge_merged": {
+      "mbtiles": "22000/BRIDGE_merged.mbtiles"
+    }
+,
+    "22000_dykcon_merged": {
+      "mbtiles": "22000/DYKCON_merged.mbtiles"
+    }
+,
+    "22000_achare_merged": {
+      "mbtiles": "22000/ACHARE_merged.mbtiles"
+    }
+,
+    "22000_lndmrk_merged": {
+      "mbtiles": "22000/LNDMRK_merged.mbtiles"
+    }
+,
+    "22000_sbdare_merged": {
+      "mbtiles": "22000/SBDARE_merged.mbtiles"
+    }
+,
+    "22000_forstc_merged": {
+      "mbtiles": "22000/FORSTC_merged.mbtiles"
+    }
+,
+    "22000_berths_merged": {
+      "mbtiles": "22000/BERTHS_merged.mbtiles"
+    }
+,
+    "22000_m_nsys_merged": {
+      "mbtiles": "22000/M_NSYS_merged.mbtiles"
+    }
+,
+    "22000_boylat_merged": {
+      "mbtiles": "22000/BOYLAT_merged.mbtiles"
+    }
+,
+    "22000_resare_merged": {
+      "mbtiles": "22000/RESARE_merged.mbtiles"
+    }
+,
+    "22000_damcon_merged": {
+      "mbtiles": "22000/DAMCON_merged.mbtiles"
+    }
+,
+    "22000_ctnare_merged": {
+      "mbtiles": "22000/CTNARE_merged.mbtiles"
+    }
+,
+    "22000_ponton_merged": {
+      "mbtiles": "22000/PONTON_merged.mbtiles"
+    }
+,
+    "22000_lndare_merged": {
+      "mbtiles": "22000/LNDARE_merged.mbtiles"
+    }
+,
+    "22000_slcons_merged": {
+      "mbtiles": "22000/SLCONS_merged.mbtiles"
+    }
+,
+    "22000_buaare_merged": {
+      "mbtiles": "22000/BUAARE_merged.mbtiles"
+    }
+,
+    "22000_dmpgrd_merged": {
+      "mbtiles": "22000/DMPGRD_merged.mbtiles"
+    }
+,
+    "22000_tunnel_merged": {
+      "mbtiles": "22000/TUNNEL_merged.mbtiles"
+    }
+,
+    "22000_rectrc_merged": {
+      "mbtiles": "22000/RECTRC_merged.mbtiles"
+    }
+,
+    "22000_rtpbcn_merged": {
+      "mbtiles": "22000/RTPBCN_merged.mbtiles"
+    }
+,
+    "22000_fairwy_merged": {
+      "mbtiles": "22000/FAIRWY_merged.mbtiles"
+    }
+,
+    "22000_causwy_merged": {
+      "mbtiles": "22000/CAUSWY_merged.mbtiles"
+    }
+,
+    "22000_boyspp_merged": {
+      "mbtiles": "22000/BOYSPP_merged.mbtiles"
+    }
+,
+    "22000_prcare_merged": {
+      "mbtiles": "22000/PRCARE_merged.mbtiles"
+    }
+,
+    "22000_boyisd_merged": {
+      "mbtiles": "22000/BOYISD_merged.mbtiles"
+    }
+,
+    "22000_rctlpt_merged": {
+      "mbtiles": "22000/RCTLPT_merged.mbtiles"
+    }
+,
+    "22000_m_qual_merged": {
+      "mbtiles": "22000/M_QUAL_merged.mbtiles"
+    }
+,
+    "22000_depcnt_merged": {
+      "mbtiles": "22000/DEPCNT_merged.mbtiles"
+    }
+,
+    "22000_sistaw_merged": {
+      "mbtiles": "22000/SISTAW_merged.mbtiles"
+    }
+,
+    "22000_morfac_merged": {
+      "mbtiles": "22000/MORFAC_merged.mbtiles"
+    }
+,
+    "22000_wrecks_merged": {
+      "mbtiles": "22000/WRECKS_merged.mbtiles"
+    }
+,
+    "22000_litves_merged": {
+      "mbtiles": "22000/LITVES_merged.mbtiles"
+    }
+,
+    "22000_seaare_merged": {
+      "mbtiles": "22000/SEAARE_merged.mbtiles"
+    }
+,
+    "22000_rivers_merged": {
+      "mbtiles": "22000/RIVERS_merged.mbtiles"
+    }
+,
+    "22000_fshfac_merged": {
+      "mbtiles": "22000/FSHFAC_merged.mbtiles"
+    }
+,
+    "22000_bcncar_merged": {
+      "mbtiles": "22000/BCNCAR_merged.mbtiles"
+    }
+,
+    "22000_m_covr_merged": {
+      "mbtiles": "22000/M_COVR_merged.mbtiles"
+    }
+,
+    "22000_uwtroc_merged": {
+      "mbtiles": "22000/UWTROC_merged.mbtiles"
+    }
+,
+    "22000_navlne_merged": {
+      "mbtiles": "22000/NAVLNE_merged.mbtiles"
+    }
+,
+    "22000_depare_merged": {
+      "mbtiles": "22000/DEPARE_merged.mbtiles"
+    }
+,
+    "22000_m_npub_merged": {
+      "mbtiles": "22000/M_NPUB_merged.mbtiles"
+    }
+,
+    "22000_drydoc_merged": {
+      "mbtiles": "22000/DRYDOC_merged.mbtiles"
+    }
+,
+    "22000_slotop_merged": {
+      "mbtiles": "22000/SLOTOP_merged.mbtiles"
+    }
+,
+    "22000_lights_merged": {
+      "mbtiles": "22000/LIGHTS_merged.mbtiles"
+    }
+,
+    "22000_lndelv_merged": {
+      "mbtiles": "22000/LNDELV_merged.mbtiles"
+    }
+,
+    "22000_lakare_merged": {
+      "mbtiles": "22000/LAKARE_merged.mbtiles"
+    }
+,
+    "22000_obstrn_merged": {
+      "mbtiles": "22000/OBSTRN_merged.mbtiles"
+    }
+,
+    "22000_ofsplf_merged": {
+      "mbtiles": "22000/OFSPLF_merged.mbtiles"
+    }
+,
+    "22000_topmar_merged": {
+      "mbtiles": "22000/TOPMAR_merged.mbtiles"
+    }
+,
+    "22000_lndrgn_merged": {
+      "mbtiles": "22000/LNDRGN_merged.mbtiles"
+    }
+,
+    "22000_bcnlat_merged": {
+      "mbtiles": "22000/BCNLAT_merged.mbtiles"
+    }
+,
+    "45000_rdocal_merged": {
+      "mbtiles": "45000/RDOCAL_merged.mbtiles"
+    }
+,
+    "45000_soundg_merged": {
+      "mbtiles": "45000/SOUNDG_merged.mbtiles"
+    }
+,
+    "45000_hrbare_merged": {
+      "mbtiles": "45000/HRBARE_merged.mbtiles"
+    }
+,
+    "45000_ts_pad_merged": {
+      "mbtiles": "45000/TS_PAD_merged.mbtiles"
+    }
+,
+    "45000_tsezne_merged": {
+      "mbtiles": "45000/TSEZNE_merged.mbtiles"
+    }
+,
+    "45000_canals_merged": {
+      "mbtiles": "45000/CANALS_merged.mbtiles"
+    }
+,
+    "45000_fogsig_merged": {
+      "mbtiles": "45000/FOGSIG_merged.mbtiles"
+    }
+,
+    "45000_tsslpt_merged": {
+      "mbtiles": "45000/TSSLPT_merged.mbtiles"
+    }
+,
+    "45000_bcnspp_merged": {
+      "mbtiles": "45000/BCNSPP_merged.mbtiles"
+    }
+,
+    "45000_pilbop_merged": {
+      "mbtiles": "45000/PILBOP_merged.mbtiles"
+    }
+,
+    "45000_ts_feb_merged": {
+      "mbtiles": "45000/TS_FEB_merged.mbtiles"
+    }
+,
+    "45000_boycar_merged": {
+      "mbtiles": "45000/BOYCAR_merged.mbtiles"
+    }
+,
+    "45000_coalne_merged": {
+      "mbtiles": "45000/COALNE_merged.mbtiles"
+    }
+,
+    "45000_roadwy_merged": {
+      "mbtiles": "45000/ROADWY_merged.mbtiles"
+    }
+,
+    "45000_fnclne_merged": {
+      "mbtiles": "45000/FNCLNE_merged.mbtiles"
+    }
+,
+    "45000_magvar_merged": {
+      "mbtiles": "45000/MAGVAR_merged.mbtiles"
+    }
+,
+    "45000_railwy_merged": {
+      "mbtiles": "45000/RAILWY_merged.mbtiles"
+    }
+,
+    "45000_wattur_merged": {
+      "mbtiles": "45000/WATTUR_merged.mbtiles"
+    }
+,
+    "45000_unsare_merged": {
+      "mbtiles": "45000/UNSARE_merged.mbtiles"
+    }
+,
+    "45000_buisgl_merged": {
+      "mbtiles": "45000/BUISGL_merged.mbtiles"
+    }
+,
+    "45000_bridge_merged": {
+      "mbtiles": "45000/BRIDGE_merged.mbtiles"
+    }
+,
+    "45000_dykcon_merged": {
+      "mbtiles": "45000/DYKCON_merged.mbtiles"
+    }
+,
+    "45000_achare_merged": {
+      "mbtiles": "45000/ACHARE_merged.mbtiles"
+    }
+,
+    "45000_lndmrk_merged": {
+      "mbtiles": "45000/LNDMRK_merged.mbtiles"
+    }
+,
+    "45000_sbdare_merged": {
+      "mbtiles": "45000/SBDARE_merged.mbtiles"
+    }
+,
+    "45000_forstc_merged": {
+      "mbtiles": "45000/FORSTC_merged.mbtiles"
+    }
+,
+    "45000_berths_merged": {
+      "mbtiles": "45000/BERTHS_merged.mbtiles"
+    }
+,
+    "45000_m_nsys_merged": {
+      "mbtiles": "45000/M_NSYS_merged.mbtiles"
+    }
+,
+    "45000_boylat_merged": {
+      "mbtiles": "45000/BOYLAT_merged.mbtiles"
+    }
+,
+    "45000_resare_merged": {
+      "mbtiles": "45000/RESARE_merged.mbtiles"
+    }
+,
+    "45000_damcon_merged": {
+      "mbtiles": "45000/DAMCON_merged.mbtiles"
+    }
+,
+    "45000_ctnare_merged": {
+      "mbtiles": "45000/CTNARE_merged.mbtiles"
+    }
+,
+    "45000_ponton_merged": {
+      "mbtiles": "45000/PONTON_merged.mbtiles"
+    }
+,
+    "45000_lndare_merged": {
+      "mbtiles": "45000/LNDARE_merged.mbtiles"
+    }
+,
+    "45000_slcons_merged": {
+      "mbtiles": "45000/SLCONS_merged.mbtiles"
+    }
+,
+    "45000_buaare_merged": {
+      "mbtiles": "45000/BUAARE_merged.mbtiles"
+    }
+,
+    "45000_dmpgrd_merged": {
+      "mbtiles": "45000/DMPGRD_merged.mbtiles"
+    }
+,
+    "45000_rectrc_merged": {
+      "mbtiles": "45000/RECTRC_merged.mbtiles"
+    }
+,
+    "45000_rtpbcn_merged": {
+      "mbtiles": "45000/RTPBCN_merged.mbtiles"
+    }
+,
+    "45000_fairwy_merged": {
+      "mbtiles": "45000/FAIRWY_merged.mbtiles"
+    }
+,
+    "45000_causwy_merged": {
+      "mbtiles": "45000/CAUSWY_merged.mbtiles"
+    }
+,
+    "45000_boyspp_merged": {
+      "mbtiles": "45000/BOYSPP_merged.mbtiles"
+    }
+,
+    "45000_tssbnd_merged": {
+      "mbtiles": "45000/TSSBND_merged.mbtiles"
+    }
+,
+    "45000_prcare_merged": {
+      "mbtiles": "45000/PRCARE_merged.mbtiles"
+    }
+,
+    "45000_boyisd_merged": {
+      "mbtiles": "45000/BOYISD_merged.mbtiles"
+    }
+,
+    "45000_m_qual_merged": {
+      "mbtiles": "45000/M_QUAL_merged.mbtiles"
+    }
+,
+    "45000_depcnt_merged": {
+      "mbtiles": "45000/DEPCNT_merged.mbtiles"
+    }
+,
+    "45000_sistaw_merged": {
+      "mbtiles": "45000/SISTAW_merged.mbtiles"
+    }
+,
+    "45000_wrecks_merged": {
+      "mbtiles": "45000/WRECKS_merged.mbtiles"
+    }
+,
+    "45000_litves_merged": {
+      "mbtiles": "45000/LITVES_merged.mbtiles"
+    }
+,
+    "45000_seaare_merged": {
+      "mbtiles": "45000/SEAARE_merged.mbtiles"
+    }
+,
+    "45000_rivers_merged": {
+      "mbtiles": "45000/RIVERS_merged.mbtiles"
+    }
+,
+    "45000_rdosta_merged": {
+      "mbtiles": "45000/RDOSTA_merged.mbtiles"
+    }
+,
+    "45000_m_covr_merged": {
+      "mbtiles": "45000/M_COVR_merged.mbtiles"
+    }
+,
+    "45000_uwtroc_merged": {
+      "mbtiles": "45000/UWTROC_merged.mbtiles"
+    }
+,
+    "45000_navlne_merged": {
+      "mbtiles": "45000/NAVLNE_merged.mbtiles"
+    }
+,
+    "45000_depare_merged": {
+      "mbtiles": "45000/DEPARE_merged.mbtiles"
+    }
+,
+    "45000_m_npub_merged": {
+      "mbtiles": "45000/M_NPUB_merged.mbtiles"
+    }
+,
+    "45000_slotop_merged": {
+      "mbtiles": "45000/SLOTOP_merged.mbtiles"
+    }
+,
+    "45000_lights_merged": {
+      "mbtiles": "45000/LIGHTS_merged.mbtiles"
+    }
+,
+    "45000_gatcon_merged": {
+      "mbtiles": "45000/GATCON_merged.mbtiles"
+    }
+,
+    "45000_lndelv_merged": {
+      "mbtiles": "45000/LNDELV_merged.mbtiles"
+    }
+,
+    "45000_lakare_merged": {
+      "mbtiles": "45000/LAKARE_merged.mbtiles"
+    }
+,
+    "45000_obstrn_merged": {
+      "mbtiles": "45000/OBSTRN_merged.mbtiles"
+    }
+,
+    "45000_ofsplf_merged": {
+      "mbtiles": "45000/OFSPLF_merged.mbtiles"
+    }
+,
+    "45000_topmar_merged": {
+      "mbtiles": "45000/TOPMAR_merged.mbtiles"
+    }
+,
+    "45000_lndrgn_merged": {
+      "mbtiles": "45000/LNDRGN_merged.mbtiles"
+    }
+,
+    "45000_bcnlat_merged": {
+      "mbtiles": "45000/BCNLAT_merged.mbtiles"
+    }
+,
+    "1210011_soundg_merged": {
+      "mbtiles": "1210011/SOUNDG_merged.mbtiles"
+    }
+,
+    "1210011_hrbare_merged": {
+      "mbtiles": "1210011/HRBARE_merged.mbtiles"
+    }
+,
+    "1210011_boysaw_merged": {
+      "mbtiles": "1210011/BOYSAW_merged.mbtiles"
+    }
+,
+    "1210011_istzne_merged": {
+      "mbtiles": "1210011/ISTZNE_merged.mbtiles"
+    }
+,
+    "1210011_ts_pad_merged": {
+      "mbtiles": "1210011/TS_PAD_merged.mbtiles"
+    }
+,
+    "1210011_tsezne_merged": {
+      "mbtiles": "1210011/TSEZNE_merged.mbtiles"
+    }
+,
+    "1210011_fogsig_merged": {
+      "mbtiles": "1210011/FOGSIG_merged.mbtiles"
+    }
+,
+    "1210011_tsslpt_merged": {
+      "mbtiles": "1210011/TSSLPT_merged.mbtiles"
+    }
+,
+    "1210011_tselne_merged": {
+      "mbtiles": "1210011/TSELNE_merged.mbtiles"
+    }
+,
+    "1210011_bcnspp_merged": {
+      "mbtiles": "1210011/BCNSPP_merged.mbtiles"
+    }
+,
+    "1210011_ts_feb_merged": {
+      "mbtiles": "1210011/TS_FEB_merged.mbtiles"
+    }
+,
+    "1210011_cblsub_merged": {
+      "mbtiles": "1210011/CBLSUB_merged.mbtiles"
+    }
+,
+    "1210011_coalne_merged": {
+      "mbtiles": "1210011/COALNE_merged.mbtiles"
+    }
+,
+    "1210011_roadwy_merged": {
+      "mbtiles": "1210011/ROADWY_merged.mbtiles"
+    }
+,
+    "1210011_magvar_merged": {
+      "mbtiles": "1210011/MAGVAR_merged.mbtiles"
+    }
+,
+    "1210011_railwy_merged": {
+      "mbtiles": "1210011/RAILWY_merged.mbtiles"
+    }
+,
+    "1210011_wattur_merged": {
+      "mbtiles": "1210011/WATTUR_merged.mbtiles"
+    }
+,
+    "1210011_bridge_merged": {
+      "mbtiles": "1210011/BRIDGE_merged.mbtiles"
+    }
+,
+    "1210011_pipsol_merged": {
+      "mbtiles": "1210011/PIPSOL_merged.mbtiles"
+    }
+,
+    "1210011_lndmrk_merged": {
+      "mbtiles": "1210011/LNDMRK_merged.mbtiles"
+    }
+,
+    "1210011_sbdare_merged": {
+      "mbtiles": "1210011/SBDARE_merged.mbtiles"
+    }
+,
+    "1210011_m_nsys_merged": {
+      "mbtiles": "1210011/M_NSYS_merged.mbtiles"
+    }
+,
+    "1210011_resare_merged": {
+      "mbtiles": "1210011/RESARE_merged.mbtiles"
+    }
+,
+    "1210011_ctnare_merged": {
+      "mbtiles": "1210011/CTNARE_merged.mbtiles"
+    }
+,
+    "1210011_lndare_merged": {
+      "mbtiles": "1210011/LNDARE_merged.mbtiles"
+    }
+,
+    "1210011_slcons_merged": {
+      "mbtiles": "1210011/SLCONS_merged.mbtiles"
+    }
+,
+    "1210011_buaare_merged": {
+      "mbtiles": "1210011/BUAARE_merged.mbtiles"
+    }
+,
+    "1210011_tesare_merged": {
+      "mbtiles": "1210011/TESARE_merged.mbtiles"
+    }
+,
+    "1210011_stslne_merged": {
+      "mbtiles": "1210011/STSLNE_merged.mbtiles"
+    }
+,
+    "1210011_rtpbcn_merged": {
+      "mbtiles": "1210011/RTPBCN_merged.mbtiles"
+    }
+,
+    "1210011_fairwy_merged": {
+      "mbtiles": "1210011/FAIRWY_merged.mbtiles"
+    }
+,
+    "1210011_causwy_merged": {
+      "mbtiles": "1210011/CAUSWY_merged.mbtiles"
+    }
+,
+    "1210011_radsta_merged": {
+      "mbtiles": "1210011/RADSTA_merged.mbtiles"
+    }
+,
+    "1210011_boyspp_merged": {
+      "mbtiles": "1210011/BOYSPP_merged.mbtiles"
+    }
+,
+    "1210011_tssbnd_merged": {
+      "mbtiles": "1210011/TSSBND_merged.mbtiles"
+    }
+,
+    "1210011_prcare_merged": {
+      "mbtiles": "1210011/PRCARE_merged.mbtiles"
+    }
+,
+    "1210011_boyisd_merged": {
+      "mbtiles": "1210011/BOYISD_merged.mbtiles"
+    }
+,
+    "1210011_m_qual_merged": {
+      "mbtiles": "1210011/M_QUAL_merged.mbtiles"
+    }
+,
+    "1210011_depcnt_merged": {
+      "mbtiles": "1210011/DEPCNT_merged.mbtiles"
+    }
+,
+    "1210011_sistaw_merged": {
+      "mbtiles": "1210011/SISTAW_merged.mbtiles"
+    }
+,
+    "1210011_morfac_merged": {
+      "mbtiles": "1210011/MORFAC_merged.mbtiles"
+    }
+,
+    "1210011_wrecks_merged": {
+      "mbtiles": "1210011/WRECKS_merged.mbtiles"
+    }
+,
+    "1210011_litves_merged": {
+      "mbtiles": "1210011/LITVES_merged.mbtiles"
+    }
+,
+    "1210011_seaare_merged": {
+      "mbtiles": "1210011/SEAARE_merged.mbtiles"
+    }
+,
+    "1210011_marcul_merged": {
+      "mbtiles": "1210011/MARCUL_merged.mbtiles"
+    }
+,
+    "1210011_rivers_merged": {
+      "mbtiles": "1210011/RIVERS_merged.mbtiles"
+    }
+,
+    "1210011_fshfac_merged": {
+      "mbtiles": "1210011/FSHFAC_merged.mbtiles"
+    }
+,
+    "1210011_rdosta_merged": {
+      "mbtiles": "1210011/RDOSTA_merged.mbtiles"
+    }
+,
+    "1210011_m_covr_merged": {
+      "mbtiles": "1210011/M_COVR_merged.mbtiles"
+    }
+,
+    "1210011_uwtroc_merged": {
+      "mbtiles": "1210011/UWTROC_merged.mbtiles"
+    }
+,
+    "1210011_depare_merged": {
+      "mbtiles": "1210011/DEPARE_merged.mbtiles"
+    }
+,
+    "1210011_lights_merged": {
+      "mbtiles": "1210011/LIGHTS_merged.mbtiles"
+    }
+,
+    "1210011_lndelv_merged": {
+      "mbtiles": "1210011/LNDELV_merged.mbtiles"
+    }
+,
+    "1210011_obstrn_merged": {
+      "mbtiles": "1210011/OBSTRN_merged.mbtiles"
+    }
+,
+    "1210011_ofsplf_merged": {
+      "mbtiles": "1210011/OFSPLF_merged.mbtiles"
+    }
+,
+    "1210011_topmar_merged": {
+      "mbtiles": "1210011/TOPMAR_merged.mbtiles"
+    }
+,
+    "1210011_lndrgn_merged": {
+      "mbtiles": "1210011/LNDRGN_merged.mbtiles"
+    }
+,
+    "1210011_ctrpnt_merged": {
+      "mbtiles": "1210011/CTRPNT_merged.mbtiles"
+    }
+  }
+}

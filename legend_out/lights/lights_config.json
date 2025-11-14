@@ -1,0 +1,90 @@
+{
+  "comment": "灯标符号配置文件 - 用于动态渲染灯标",
+  "baseUrl": "legend_out/lights/",
+  
+  "bodyColors": {
+    "1": { "name": "white", "file": "body_white.png", "color": "#FFFFFF", "chinese": "白色" },
+    "3": { "name": "red", "file": "body_red.png", "color": "#E03C31", "chinese": "红色" },
+    "4": { "name": "green", "file": "body_green.png", "color": "#00A651", "chinese": "绿色" },
+    "6": { "name": "yellow", "file": "body_yellow.png", "color": "#FFD700", "chinese": "黄色" },
+    "11": { "name": "black", "file": "body_black.png", "color": "#000000", "chinese": "黑色" },
+    "3,4,3": { "name": "red-green-red", "file": "body_red-green-red.png", "chinese": "红绿红" },
+    "3,1": { "name": "red-white", "file": "body_red-white.png", "chinese": "红白" },
+    "3,1,3,1": { "name": "red-white-red-white", "file": "body_red-white-red-white.png", "chinese": "红白红白" },
+    "4,1,4": { "name": "green-white-green", "file": "body_green-white-green.png", "chinese": "绿白绿" },
+    "11,6,11": { "name": "black-yellow-black", "file": "body_black-yellow-black.png", "chinese": "黑黄黑" }
+  },
+  
+  "flareColors": {
+    "R": { "name": "red", "file": "flare_red.png", "color": "#FF0000", "chinese": "红光" },
+    "G": { "name": "green", "file": "flare_green.png", "color": "#00FF00", "chinese": "绿光" },
+    "Y": { "name": "yellow", "file": "flare_yellow.png", "color": "#FFFF00", "chinese": "黄光" },
+    "W": { "name": "white", "file": "flare_white.png", "color": "#FFFFFF", "chinese": "白光" },
+    "Am": { "name": "amber", "file": "flare_amber.png", "color": "#FFBF00", "chinese": "琥珀光" }
+  },
+  
+  "topmarkShapes": {
+    "5": { "name": "triangle", "file": "topmark_triangle.png", "chinese": "正三角", "description": "尖端向上，北方位标" },
+    "6": { "name": "triangle-down", "file": "topmark_triangle-down.png", "chinese": "倒三角", "description": "尖端向下，南方位标" },
+    "7": { "name": "diamond", "file": "topmark_diamond.png", "chinese": "菱形", "description": "东/西方位标" },
+    "8": { "name": "cross", "file": "topmark_cross.png", "chinese": "十字叉", "description": "孤立危险标" },
+    "10": { "name": "cone", "file": "topmark_cone.png", "chinese": "单锥", "description": "尖端向上" },
+    "11": { "name": "cylinder", "file": "topmark_cylinder.png", "chinese": "圆柱", "description": "特殊用途" },
+    "12": { "name": "sphere", "file": "topmark_sphere.png", "chinese": "单球", "description": "特殊用途" },
+    "13": { "name": "double-cone", "file": "topmark_double-cone.png", "chinese": "双锥", "description": "两个倒三角" },
+    "14": { "name": "cone-up-cone-down", "file": "topmark_cone-up-cone-down.png", "chinese": "一正一反三角", "description": "一个正三角+一个倒三角（上下对接）" },
+    "18": { "name": "double-sphere", "file": "topmark_double-sphere.png", "chinese": "双球", "description": "侧标" }
+  },
+  
+  "combinations": {
+    "comment": "预组合的完整灯标符号（可选）",
+    "red_red": { "file": "combo_red-body_red-flare.png", "description": "红色灯体+红色光芒" },
+    "green_green": { "file": "combo_green-body_green-flare.png", "description": "绿色灯体+绿色光芒" },
+    "red_triangle": { "file": "combo_red-body_triangle.png", "description": "红色灯体+三角顶标" }
+  },
+  
+  "defaultIcon": {
+    "file": "body_yellow.png",
+    "fallbackColor": "#FFFF00",
+    "description": "默认使用黄色灯体"
+  },
+  
+  "s57Attributes": {
+    "comment": "S-57 标准属性对照表",
+    "COLOUR": "灯体颜色属性，多值用逗号分隔",
+    "LITCHR": "灯光特性（颜色）",
+    "TOPSHP": "顶标形状",
+    "examples": {
+      "红色方位标": {
+        "COLOUR": "3",
+        "LITCHR": "R",
+        "TOPSHP": "5"
+      },
+      "绿色侧标": {
+        "COLOUR": "4",
+        "LITCHR": "G",
+        "TOPSHP": "10"
+      }
+    }
+  },
+  
+  "renderingRules": {
+    "comment": "渲染规则",
+    "layerOrder": [
+      "body",
+      "flare",
+      "topmark"
+    ],
+    "sizes": {
+      "body": { "width": 12, "height": 12 },
+      "flare": { "width": 24, "height": 24 },
+      "topmark": { "width": 8, "height": 8 }
+    },
+    "offsets": {
+      "body": { "x": 0, "y": 0 },
+      "flare": { "x": 0, "y": 0 },
+      "topmark": { "x": 0, "y": -8 }
+    }
+  }
+}
+

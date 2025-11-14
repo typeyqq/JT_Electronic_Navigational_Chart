@@ -1,0 +1,97 @@
+# 灯标图片文件清单
+
+## 请将你的图片按以下方式重命名：
+
+### 一、灯体颜色（Light Body） - 你已有的
+
+[ ] body_red.png              ← 你的"纯红的灯体"
+[ ] body_green.png            ← 你的"纯绿的灯体"
+[ ] body_yellow.png           ← 你的"纯黄的灯体"
+[ ] body_red-green-red.png    ← 你的"红绿红灯体"
+[ ] body_red-white.png        ← 你的"红白这种顺序的灯体"
+[ ] body_red-white-red-white.png  ← 你的"红白红白这种颜色的灯体"
+
+### 二、灯光颜色（Light Flare） - 你已有的
+
+[ ] flare_red.png             ← 你的"红色的光"
+[ ] flare_yellow.png          ← 你的"黄色的光"
+[ ] flare_green.png           ← 你的"绿色的光"
+
+### 三、顶标形状（Topmark） - 你已有的
+
+[ ] topmark_triangle.png      ← 你的"黑正三角形头"
+[ ] topmark_diamond.png       ← 你的"黑平行四边形头"
+[ ] topmark_cross.png         ← 你的"单黑叉头"
+[ ] topmark_double-cone.png   ← 你的"两个倒黑三角头"
+
+---
+
+## 常用补充（如果你还有其他图片）
+
+### 灯体颜色（补充）
+[ ] body_white.png            - 纯白色灯体
+[ ] body_green-white-green.png - 绿白绿灯体
+[ ] body_black.png            - 黑色灯体
+
+### 灯光颜色（补充）
+[ ] flare_white.png           - 白色光芒
+[ ] flare_amber.png           - 琥珀色光芒
+
+### 顶标形状（补充）
+[ ] topmark_triangle-down.png - 倒三角（尖端向下）
+[ ] topmark_cone.png          - 单锥形（尖端向上）
+[ ] topmark_cylinder.png      - 圆柱形
+[ ] topmark_sphere.png        - 单球形
+[ ] topmark_double-sphere.png - 双球形
+
+---
+
+## 快速重命名命令（Windows PowerShell）
+
+如果你的图片按顺序排列，可以用以下命令快速重命名：
+
+```powershell
+# 进入 lights 文件夹
+cd "d:\anaconda_code\1javascript\electronic-chart-viewer\legend_out\lights"
+
+# 假设你的文件是 image1.png, image2.png, ... image13.png
+# 按顺序重命名：
+
+Rename-Item "image1.png" "body_red.png"
+Rename-Item "image2.png" "body_green.png"
+Rename-Item "image3.png" "body_yellow.png"
+Rename-Item "image4.png" "body_red-green-red.png"
+Rename-Item "image5.png" "body_red-white.png"
+Rename-Item "image6.png" "body_red-white-red-white.png"
+Rename-Item "image7.png" "flare_red.png"
+Rename-Item "image8.png" "flare_yellow.png"
+Rename-Item "image9.png" "flare_green.png"
+Rename-Item "image10.png" "topmark_triangle.png"
+Rename-Item "image11.png" "topmark_diamond.png"
+Rename-Item "image12.png" "topmark_cross.png"
+Rename-Item "image13.png" "topmark_double-cone.png"
+```
+
+---
+
+## 检查清单
+
+重命名完成后，请检查：
+
+✓ 所有文件都是 PNG 格式
+✓ 所有图片背景都是透明的
+✓ 文件名没有空格或特殊字符
+✓ 文件名全部小写（除了扩展名）
+✓ 图片尺寸合适（建议 32x32 或 48x48 像素）
+
+---
+
+## 完成后通知我
+
+文件整理好后，告诉我：
+1. 哪些文件已经创建
+2. 是否有缺失的文件
+3. 图片的实际尺寸是多少
+
+我会帮你在 app.js 中实现动态灯标渲染功能。
+

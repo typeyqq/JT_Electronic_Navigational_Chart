@@ -1,0 +1,292 @@
+{
+    "options": {
+      "paths": {
+        "root": "/data",
+        "mbtiles": "/data"
+      }
+    },
+    "data": {
+      "achare_merged": {
+        "mbtiles": "ACHARE_merged.mbtiles"
+      },
+      "achbrt_merged": {
+        "mbtiles": "ACHBRT_merged.mbtiles"
+      },
+      "bcncar_merged": {
+        "mbtiles": "BCNCAR_merged.mbtiles"
+      },
+      "bcnisd_merged": {
+        "mbtiles": "BCNISD_merged.mbtiles"
+      },
+      "bcnlat_merged": {
+        "mbtiles": "BCNLAT_merged.mbtiles"
+      },
+      "bcnsp_merged": {
+        "mbtiles": "BCNSPP_merged.mbtiles"
+      },
+      "bertbs_merged": {
+        "mbtiles": "BERTHS_merged.mbtiles"
+      },
+      "boycar_merged": {
+        "mbtiles": "BOYCAR_merged.mbtiles"
+      },
+      "boyisd_merged": {
+        "mbtiles": "BOYISD_merged.mbtiles"
+      },
+      "boylat_merged": {
+        "mbtiles": "BOYLAT_merged.mbtiles"
+      },
+      "boysaw_merged": {
+        "mbtiles": "BOYSAW_merged.mbtiles"
+      },
+      "boyspp_merged": {
+        "mbtiles": "BOYSPP_merged.mbtiles"
+      },
+      "bridge_merged": {
+        "mbtiles": "BRIDGE_merged.mbtiles"
+      },
+      "buaare_merged": {
+        "mbtiles": "BUAARE_merged.mbtiles"
+      },
+      "buisgl_merged": {
+        "mbtiles": "BUISGL_merged.mbtiles"
+      },
+      "c_aggr_merged": {
+        "mbtiles": "C_AGGR_merged.mbtiles"
+      },
+      "canals_merged": {
+        "mbtiles": "CANALS_merged.mbtiles"
+      },
+      "causwy_merged": {
+        "mbtiles": "CAUSWY_merged.mbtiles"
+      },
+      "cblare_merged": {
+        "mbtiles": "CBLARE_merged.mbtiles"
+      },
+      "cblohd_merged": {
+        "mbtiles": "CBLOHD_merged.mbtiles"
+      },
+      "cblsub_merged": {
+        "mbtiles": "CBLSUB_merged.mbtiles"
+      },
+      "coalne_merged": {
+        "mbtiles": "COALNE_merged.mbtiles"
+      },
+      "connectednode_merged": {
+        "mbtiles": "ConnectedNode_merged.mbtiles"
+      },
+      "cranes_merged": {
+        "mbtiles": "CRANES_merged.mbtiles"
+      },
+      "ctnare_merged": {
+        "mbtiles": "CTNARE_merged.mbtiles"
+      },
+      "damcon_merged": {
+        "mbtiles": "DAMCON_merged.mbtiles"
+      },
+      "depare_temp_merged": {
+        "mbtiles": "DEPARE_temp_merged.mbtiles"
+      },
+      "depcnt_merged": {
+        "mbtiles": "DEPCNT_merged.mbtiles"
+      },
+      "dmpgrd_merged": {
+        "mbtiles": "DMPGRD_merged.mbtiles"
+      },
+      "drydoc_merged": {
+        "mbtiles": "DRYDOC_merged.mbtiles"
+      },
+      "dsid_merged": {
+        "mbtiles": "DSID_merged.mbtiles"
+      },
+      "edge_merged": {
+        "mbtiles": "Edge_merged.mbtiles"
+      },
+      "face_merged": {
+        "mbtiles": "Face_merged.mbtiles"
+      },
+      "fairwy_merged": {
+        "mbtiles": "FAIRWY_merged.mbtiles"
+      },
+      "feryrt_merged": {
+        "mbtiles": "FERYRT_merged.mbtiles"
+      },
+      "flodoc_merged": {
+        "mbtiles": "FLODOC_merged.mbtiles"
+      },
+      "fnclne_merged": {
+        "mbtiles": "FNCLNE_merged.mbtiles"
+      },
+      "fogsig_merged": {
+        "mbtiles": "FOGSIG_merged.mbtiles"
+      },
+      "forstc_merged": {
+        "mbtiles": "FORSTC_merged.mbtiles"
+      },
+      "fshfac_merged": {
+        "mbtiles": "FSHFAC_merged.mbtiles"
+      },
+      "gatcon_merged": {
+        "mbtiles": "GATCON_merged.mbtiles"
+      },
+      "harbare_merged": {
+        "mbtiles": "HRBARE_merged.mbtiles"
+      },
+      "hrbfac_merged": {
+        "mbtiles": "HRBFAC_merged.mbtiles"
+      },
+      "isolatednode_merged": {
+        "mbtiles": "IsolatedNode_merged.mbtiles"
+      },
+      "lakare_merged": {
+        "mbtiles": "LAKARE_merged.mbtiles"
+      },
+      "lights_merged": {
+        "mbtiles": "LIGHTS_merged.mbtiles"
+      },
+      "litves_merged": {
+        "mbtiles": "LITVES_merged.mbtiles"
+      },
+      "lndare_merged": {
+        "mbtiles": "LNDARE_merged.mbtiles"
+      },
+      "lndelv_merged": {
+        "mbtiles": "LNDELV_merged.mbtiles"
+      },
+      "lndmrk_merged": {
+        "mbtiles": "LNDMRK_merged.mbtiles"
+      },
+      "lndrgn_merged": {
+        "mbtiles": "LNDRGN_merged.mbtiles"
+      },
+      "magvar_merged": {
+        "mbtiles": "MAGVAR_merged.mbtiles"
+      },
+      "marcul_merged": {
+        "mbtiles": "MARCUL_merged.mbtiles"
+      },
+      "m_covr_merged": {
+        "mbtiles": "M_COVR_merged.mbtiles"
+      },
+      "m_nsys_merged": {
+        "mbtiles": "M_NSYS_merged.mbtiles"
+      },
+      "morfac_merged": {
+        "mbtiles": "MORFAC_merged.mbtiles"
+      },
+      "m_qual_merged": {
+        "mbtiles": "M_QUAL_merged.mbtiles"
+      },
+      "navlne_merged": {
+        "mbtiles": "NAVLNE_merged.mbtiles"
+      },
+      "obstrn_merged": {
+        "mbtiles": "OBSTRN_merged.mbtiles"
+      },
+      "ofsplf_merged": {
+        "mbtiles": "OFSPLF_merged.mbtiles"
+      },
+      "oilbar_merged": {
+        "mbtiles": "OILBAR_merged.mbtiles"
+      },
+      "ospare_merged": {
+        "mbtiles": "OSPARE_merged.mbtiles"
+      },
+      "pilbop_merged": {
+        "mbtiles": "PILBOP_merged.mbtiles"
+      },
+      "pilpnt_merged": {
+        "mbtiles": "PILPNT_merged.mbtiles"
+      },
+      "pipsol_merged": {
+        "mbtiles": "PIPSOL_merged.mbtiles"
+      },
+      "ponton_merged": {
+        "mbtiles": "PONTON_merged.mbtiles"
+      },
+      "prcare_merged": {
+        "mbtiles": "PRCARE_merged.mbtiles"
+      },
+      "prdare_merged": {
+        "mbtiles": "PRDARE_merged.mbtiles"
+      },
+      "pylons_merged": {
+        "mbtiles": "PYLONS_merged.mbtiles"
+      },
+      "radsta_merged": {
+        "mbtiles": "RADSTA_merged.mbtiles"
+      },
+      "railwy_merged": {
+        "mbtiles": "RAILWY_merged.mbtiles"
+      },
+      "rdocal_merged": {
+        "mbtiles": "RDOCAL_merged.mbtiles"
+      },
+      "rdosta_merged": {
+        "mbtiles": "RDOSTA_merged.mbtiles"
+      },
+      "rectrc_merged": {
+        "mbtiles": "RECTRC_merged.mbtiles"
+      },
+      "resare_merged": {
+        "mbtiles": "RESARE_merged.mbtiles"
+      },
+      "rivers_merged": {
+        "mbtiles": "RIVERS_merged.mbtiles"
+      },
+      "roadwy_merged": {
+        "mbtiles": "ROADWY_merged.mbtiles"
+      },
+      "rtpbcn_merged": {
+        "mbtiles": "RTPBCN_merged.mbtiles"
+      },
+      "sbdare_merged": {
+        "mbtiles": "SBDARE_merged.mbtiles"
+      },
+      "seaare_merged": {
+        "mbtiles": "SEAARE_merged.mbtiles"
+      },
+      "siltnk_merged": {
+        "mbtiles": "SILTNK_merged.mbtiles"
+      },
+      "sistat_merged": {
+        "mbtiles": "SISTAT_merged.mbtiles"
+      },
+      "sistaw_merged": {
+        "mbtiles": "SISTAW_merged.mbtiles"
+      },
+      "slcons_merged": {
+        "mbtiles": "SLCONS_merged.mbtiles"
+      },
+      "slotop_merged": {
+        "mbtiles": "SLOTOP_merged.mbtiles"
+      },
+      "soundg_merged": {
+        "mbtiles": "SOUNDG_merged.mbtiles"
+      },
+      "topmar_merged": {
+        "mbtiles": "TOPMAR_merged.mbtiles"
+      },
+      "ts_feb_merged": {
+        "mbtiles": "TS_FEB_merged.mbtiles"
+      },
+      "ts_pad_merged": {
+        "mbtiles": "TS_PAD_merged.mbtiles"
+      },
+      "tunnel_merged": {
+        "mbtiles": "TUNNEL_merged.mbtiles"
+      },
+      "uwtroc_merged": {
+        "mbtiles": "UWTROC_merged.mbtiles"
+      },
+      "vegatn_merged": {
+        "mbtiles": "VEGATN_merged.mbtiles"
+      },
+      "wattur_merged": {
+        "mbtiles": "WATTUR_merged.mbtiles"
+      },
+      "wrecks_merged": {
+        "mbtiles": "WRECKS_merged.mbtiles"
+      }
+    }
+  }

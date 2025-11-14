@@ -1,0 +1,4 @@
+python chinese_speech_recognition.py
+python ollama_proxy.py --port 5000
+node server.js
+cd d:\anaconda_code\1javascript\electronic-chart-viewer\auther_test python mode2.py

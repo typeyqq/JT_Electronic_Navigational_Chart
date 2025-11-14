@@ -1,0 +1,21 @@
+# audio_to_llm.py 依赖清单
+
+# 基础依赖
+speech_recognition>=3.8.1
+pydub>=0.25.1
+requests>=2.25.1
+numpy>=1.21.0  # 用于音频数据处理和采样率转换
+
+# Whisper 语音识别依赖 (会自动安装)
+# 注意：SpeechRecognition会尝试自动使用系统中的Whisper模型
+
+# ffmpeg 安装指南（Windows系统）
+# 1. 下载ffmpeg: https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip
+# 2. 解压到任意位置，例如: C:\ffmpeg
+# 3. 将bin目录添加到系统环境变量PATH中，例如: C:\ffmpeg\bin
+# 4. 重启命令行窗口使更改生效
+
+# Ollama 本地大模型
+# 1. 安装Ollama: https://ollama.com/download
+# 2. 下载qwen3:8b模型: ollama pull qwen3:8b
+# 3. 确保Ollama服务在http://localhost:11434运行

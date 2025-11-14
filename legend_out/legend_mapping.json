@@ -1,0 +1,416 @@
+{
+  "categories": [
+    {
+      "id": "navigation_marks",
+      "name": "航标与浮标",
+      "icon": "🚢",
+      "items": [
+        {
+          "layerId": "bcncar_merged",
+          "name": "航标",
+          "fullName": "航标 (Beacon Cardinal)",
+          "legendFile": "引航标志  导标（Leading Mark  Daymark）DAYMAR（Daymark）  LNDMRK（Landmark）.png"
+        },
+        {
+          "layerId": "bcnlat_merged",
+          "name": "侧标",
+          "fullName": "侧标 (Beacon Lateral)",
+          "legendFile": "标桩BCNSPP.png"
+        },
+        {
+          "layerId": "bcnspp_merged",
+          "name": "特殊用途标",
+          "fullName": "特殊用途浮标 (Special Purpose Beacon)",
+          "legendFile": "专用标（Special Purpose Mark）.png"
+        },
+        {
+          "layerId": "boycar_merged",
+          "name": "方位浮标",
+          "fullName": "方位浮标 (Cardinal Buoy)",
+          "legendFile": "浮标（Buoy）类符号.png"
+        },
+        {
+          "layerId": "boyisd_merged",
+          "name": "孤立危险浮标",
+          "fullName": "孤立危险浮标 (Buoy Isolated Danger)",
+          "legendFile": "浮标（Buoy）类符号.png"
+        },
+        {
+          "layerId": "boylat_merged",
+          "name": "侧面浮标",
+          "fullName": "侧面浮标 (Buoy Lateral)",
+          "legendFile": "浮标BOYSPP.png"
+        },
+        {
+          "layerId": "boysaw_merged",
+          "name": "安全水域浮标",
+          "fullName": "安全水域浮标 (Buoy Safe Water)",
+          "legendFile": "浮标（Buoy）类符号.png"
+        },
+        {
+          "layerId": "boyspp_merged",
+          "name": "特殊用途浮标",
+          "fullName": "特殊用途浮标 (Special Purpose Buoy)",
+          "legendFile": "浮标BOYSPP.png"
+        },
+        {
+          "layerId": "lights_merged",
+          "name": "灯标",
+          "fullName": "灯标 (Light)",
+          "legendFile": "LIGHTS.png"
+        },
+        {
+          "layerId": "litves_merged",
+          "name": "灯船",
+          "fullName": "灯船 (Light Vessel)",
+          "legendFile": "灯浮标（Light Buoy）或发光标志（Luminous Beacon）BOYLAT, BOYISD, BOYSPP.png"
+        },
+        {
+          "layerId": "topmar_merged",
+          "name": "顶标",
+          "fullName": "顶标 (Topmark)",
+          "legendFile": "大型浮标或灯浮标（Light buoy）.png"
+        }
+      ]
+    },
+    {
+      "id": "traffic_management",
+      "name": "航道与交通",
+      "icon": "🛣️",
+      "items": [
+        {
+          "layerId": "fairwy_merged",
+          "name": "航道",
+          "fullName": "航道 (Fairway)",
+          "legendFile": "航向引导标（Leading mark  Range mark）.png"
+        },
+        {
+          "layerId": "tselne_merged",
+          "name": "交通分隔线",
+          "fullName": "交通分隔线 (Traffic Separation Line)",
+          "legendFile": "画在交通分隔线方案线里面tsslpt_merged.png"
+        },
+        {
+          "layerId": "tsezne_merged",
+          "name": "交通分隔区",
+          "fullName": "交通分隔区 (Traffic Separation Zone)",
+          "legendFile": null
+        },
+        {
+          "layerId": "ts_feb_merged",
+          "name": "交通分隔边界",
+          "fullName": "交通分隔边界 (Traffic Separation Boundary)",
+          "legendFile": null
+        },
+        {
+          "layerId": "tssbnd_merged",
+          "name": "TSS边界",
+          "fullName": "交通分隔方案边界 (TSS Boundary)",
+          "legendFile": null
+        },
+        {
+          "layerId": "tsslpt_merged",
+          "name": "TSS线",
+          "fullName": "交通分隔方案线 (TSS Line)",
+          "legendFile": "画在交通分隔线方案线里面tsslpt_merged.png"
+        },
+        {
+          "layerId": "istzne_merged",
+          "name": "分道通航区",
+          "fullName": "分道通航区 (Inshore Traffic Zone)",
+          "legendFile": null
+        },
+        {
+          "layerId": "achare_merged",
+          "name": "锚地",
+          "fullName": "锚地 (Anchorage Area)",
+          "legendFile": "锚地（ACHARE）.png"
+        },
+        {
+          "layerId": "berths_merged",
+          "name": "泊位",
+          "fullName": "泊位 (Berth)",
+          "legendFile": null
+        }
+      ]
+    },
+    {
+      "id": "hazards",
+      "name": "危险与限制区",
+      "icon": "⚠️",
+      "items": [
+        {
+          "layerId": "hrbare_merged",
+          "name": "危险区域",
+          "fullName": "危险区域 (Hazard Area)",
+          "legendFile": null
+        },
+        {
+          "layerId": "obstrn_merged",
+          "name": "障碍物",
+          "fullName": "障碍物 (Obstruction)",
+          "legendFile": null
+        },
+        {
+          "layerId": "uwtroc_merged",
+          "name": "水下岩石",
+          "fullName": "水下岩石 (Underwater Rock)",
+          "legendFile": null
+        },
+        {
+          "layerId": "wrecks_merged",
+          "name": "沉船",
+          "fullName": "沉船 (Wreck)",
+          "legendFile": null
+        },
+        {
+          "layerId": "resare_merged",
+          "name": "限制区",
+          "fullName": "限制区 (Restricted Area)",
+          "legendFile": "渔具分布区RESARE.png"
+        },
+        {
+          "layerId": "prcare_merged",
+          "name": "戒备区",
+          "fullName": "戒备区 (Precautionary Area)",
+          "legendFile": "航行警示信息点或注意事项（Information  Caution area）CTNARE.png"
+        },
+        {
+          "layerId": "ctnare_merged",
+          "name": "谨慎区域",
+          "fullName": "谨慎区域 (Caution Area)",
+          "legendFile": "警告或危险信息（Caution Area  Warning）CTNARE.png"
+        },
+        {
+          "layerId": "tesare_merged",
+          "name": "临时禁航区",
+          "fullName": "临时禁航区 (Temporary Exclusion Area)",
+          "legendFile": "临时禁航区.png"
+        }
+      ]
+    },
+    {
+      "id": "depth_terrain",
+      "name": "水深与地形",
+      "icon": "🌊",
+      "items": [
+        {
+          "layerId": "depare_merged",
+          "name": "水深区",
+          "fullName": "水深区 (Depth Area)",
+          "legendFile": null
+        },
+        {
+          "layerId": "depcnt_merged",
+          "name": "等深线",
+          "fullName": "等深线 (Depth Contour)",
+          "legendFile": null
+        },
+        {
+          "layerId": "soundg_merged",
+          "name": "水深点",
+          "fullName": "水深点 (Sounding)",
+          "legendFile": null
+        },
+        {
+          "layerId": "sbdare_merged",
+          "name": "海底区域",
+          "fullName": "海底区域 (Seabed Area)",
+          "legendFile": null
+        },
+        {
+          "layerId": "wattur_merged",
+          "name": "水流湍急区",
+          "fullName": "水流湍急区 (Water Turbulence)",
+          "legendFile": "潮汐流（Tidal stream）或洋流（Current）.png"
+        }
+      ]
+    },
+    {
+      "id": "land_coast",
+      "name": "陆地与海岸",
+      "icon": "🏔️",
+      "items": [
+        {
+          "layerId": "lndare_merged",
+          "name": "陆地区域",
+          "fullName": "陆地区域 (Land Area)",
+          "legendFile": null
+        },
+        {
+          "layerId": "coalne_merged",
+          "name": "海岸线",
+          "fullName": "海岸线 (Coastline)",
+          "legendFile": null
+        },
+        {
+          "layerId": "slcons_merged",
+          "name": "海岸线建筑",
+          "fullName": "海岸线建筑 (Shoreline Construction)",
+          "legendFile": null
+        },
+        {
+          "layerId": "causwy_merged",
+          "name": "堤道",
+          "fullName": "堤道 (Causeway)",
+          "legendFile": null
+        },
+        {
+          "layerId": "dykcon_merged",
+          "name": "堤坝构筑物",
+          "fullName": "堤坝构筑物 (Dyke Construction)",
+          "legendFile": "地貌特征界线（如堤坝、陆地分界、悬崖）。.png"
+        },
+        {
+          "layerId": "lndmrk_merged",
+          "name": "地标",
+          "fullName": "地标 (Landmark)",
+          "legendFile": "显著陆地地标LNDMRK（Landmark）.png"
+        },
+        {
+          "layerId": "buaare_merged",
+          "name": "建筑物区域",
+          "fullName": "建筑物区域 (Built-up Area)",
+          "legendFile": "重要地标（Landmark）或塔状结构（Tower）.png"
+        },
+        {
+          "layerId": "buisgl_merged",
+          "name": "显著建筑物",
+          "fullName": "显著建筑物 (Building Single)",
+          "legendFile": "宗教建筑（Religious building）.png"
+        }
+      ]
+    },
+    {
+      "id": "facilities",
+      "name": "设施与构筑物",
+      "icon": "🏗️",
+      "items": [
+        {
+          "layerId": "bridge_merged",
+          "name": "桥梁",
+          "fullName": "桥梁 (Bridge)",
+          "legendFile": "桥梁、栈桥或栈道结构（Bridge  Jetty  Pier）BRIDGE, JETTY, PIER.png"
+        },
+        {
+          "layerId": "railwy_merged",
+          "name": "铁路",
+          "fullName": "铁路 (Railway)",
+          "legendFile": null
+        },
+        {
+          "layerId": "roadwy_merged",
+          "name": "道路",
+          "fullName": "道路 (Roadway)",
+          "legendFile": null
+        },
+        {
+          "layerId": "ofsplf_merged",
+          "name": "海上平台",
+          "fullName": "海上平台 (Offshore Platform)",
+          "legendFile": null
+        },
+        {
+          "layerId": "pipsol_merged",
+          "name": "管道",
+          "fullName": "管道海上段 (Pipeline Submarine)",
+          "legendFile": "管道（Pipeline） 或 输油输气线（PIPSOL, PIPGAS）.png"
+        },
+        {
+          "layerId": "cblsub_merged",
+          "name": "水下缆线",
+          "fullName": "水下缆线 (Cable Submarine)",
+          "legendFile": "海底电缆（Submarine cable）.png"
+        }
+      ]
+    },
+    {
+      "id": "fishing",
+      "name": "渔业与养殖",
+      "icon": "🐟",
+      "items": [
+        {
+          "layerId": "fshfac_merged",
+          "name": "渔业设施",
+          "fullName": "渔业设施 (Fishing Facility)",
+          "legendFile": "系泊设施（FSHFAC）.png"
+        },
+        {
+          "layerId": "marcul_merged",
+          "name": "海洋养殖",
+          "fullName": "海洋养殖 (Marine Culture)",
+          "legendFile": "渔区FSHFAC.png"
+        }
+      ]
+    },
+    {
+      "id": "communication",
+      "name": "导航与通信",
+      "icon": "📡",
+      "items": [
+        {
+          "layerId": "radsta_merged",
+          "name": "雷达站",
+          "fullName": "雷达站 (Radar Station)",
+          "legendFile": "无线电导航  雷达站点（Radio or Radar Station）RADSTA（Radar Station）  RSCSTA（Radio Station）.png"
+        },
+        {
+          "layerId": "rdosta_merged",
+          "name": "无线电台",
+          "fullName": "无线电台 (Radio Station)",
+          "legendFile": "雷达反射器（RDOSTA）.png"
+        },
+        {
+          "layerId": "rtpbcn_merged",
+          "name": "雷达应答器",
+          "fullName": "径向标 (Radar Transponder Beacon / Racon)",
+          "legendFile": "RACON（雷达应答器）.png"
+        },
+        {
+          "layerId": "sistaw_merged",
+          "name": "信号站警告",
+          "fullName": "信号站警告 (Signal Station Warning)",
+          "legendFile": null
+        },
+        {
+          "layerId": "sistat_merged",
+          "name": "信号站",
+          "fullName": "信号站 (Signal Station)",
+          "legendFile": null
+        }
+      ]
+    },
+    {
+      "id": "natural",
+      "name": "自然地理",
+      "icon": "🌍",
+      "items": [
+        {
+          "layerId": "seaare_merged",
+          "name": "海域",
+          "fullName": "海域 (Sea Area)",
+          "legendFile": null
+        },
+        {
+          "layerId": "rivers_merged",
+          "name": "河流",
+          "fullName": "河流 (River)",
+          "legendFile": null
+        },
+        {
+          "layerId": "lakare_merged",
+          "name": "湖泊",
+          "fullName": "湖泊 (Lake)",
+          "legendFile": null
+        },
+        {
+          "layerId": "canals_merged",
+          "name": "运河",
+          "fullName": "运河 (Canals)",
+          "legendFile": null
+        }
+      ]
+    }
+  ]
+}
+

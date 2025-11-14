@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <!-- 禁用浏览器缓存 -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>电子海图查看器</title>
+    
+    <!-- 1. 引入OpenLayers的CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v8.2.0/ol.css">
+    
+    <!-- 2. 引入我们自己的样式 -->
+    <link rel="stylesheet" href="style.css">
+    
+    <meta name="description" content="基于OpenLayers的电子海图查看器，支持矢量海图数据的显示和交互">
+</head>
+<body>
+    <!-- 头部区域 -->
+    <header>
+        <div class="header-content">
+            <h1>电子海图查看器</h1>
+            
+            <!-- 头部按钮组 -->
+            <div class="header-buttons">
+                <!-- 语音控制下拉菜单 -->
+                <div class="dropdown-container">
+                    <button id="voice-control-toggle" class="dropdown-toggle">
+                        <span>🎤 语音控制</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </button>
+                    <div id="voice-control-panel" class="voice-control-panel dropdown-content">
+                        <div class="voice-control-content">
+                            <h3 style="margin-top: 0; color: #2c3e50;">语音控制系统</h3>
+                            <p style="font-size: 12px; color: #7f8c8d; margin-bottom: 15px;">
+                                通过语音或音频文件进行智能控制
+                            </p>
+                            
+                            <!-- 语音识别 -->
+                            <details class="obstacle-section" open>
+                                <summary>🎤 语音识别</summary>
+                                <div class="obstacle-content">
+                                    <button id="voice-recognition-btn" class="primary-btn" style="width: 100%; margin-bottom: 10px;">
+                                        <span class="voice-icon">🎤</span>
+                                        <span>开始语音识别</span>
+                                    </button>
+                                    <button id="import-audio-btn" class="secondary-btn" style="width: 100%; margin-bottom: 10px; font-size: 12px;">📁 导入语音文件</button>
+                                    <input type="file" id="audio-file-input" accept=".mp3,.wav,.m4a,.ogg" style="display: none;">
+                                    <textarea id="voice-input-text" class="voice-input-text" placeholder="音频识别结果将显示在这里..." readonly style="width: 100%; min-height: 80px; padding: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; resize: vertical;"></textarea>
+                                    <button id="clear-voice-input-btn" class="secondary-btn" style="width: 100%; margin-top: 5px; font-size: 11px;">🗑️ 清空识别结果</button>
+                                </div>
+                            </details>
+                            
+                            <!-- 语义理解 -->
+                            <details class="obstacle-section">
+                                <summary>🧠 语义理解</summary>
+                                <div class="obstacle-content">
+                                    <textarea id="llm-response-text" class="voice-input-text" placeholder="大模型回答将显示在这里..." readonly style="width: 100%; min-height: 100px; padding: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; resize: vertical;"></textarea>
+                                    <button id="clear-llm-response-btn" class="secondary-btn" style="width: 100%; margin-top: 5px; font-size: 11px;">🗑️ 清空回答</button>
+                                </div>
+                            </details>
+                            
+                            <!-- 状态显示 -->
+                            <div id="voice-status" class="voice-status" style="margin-top: 10px; padding: 8px; background: #f8f9fa; border-radius: 4px; font-size: 12px; border-left: 3px solid #28a745;">
+                                准备就绪
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- APF障碍物配置下拉菜单 -->
+                <div class="dropdown-container">
+                    <button id="apf-config-toggle" class="dropdown-toggle">
+                        <span>⚓ APF障碍物配置</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </button>
+                    <div id="apf-config-panel" class="apf-config-panel dropdown-content">
+                        <div class="apf-config-content">
+                            <h3 style="margin-top: 0; color: #2c3e50;">局部避障参数配置</h3>
+                            <p style="font-size: 12px; color: #7f8c8d; margin-bottom: 15px;">
+                                配置规划船舶和动态障碍船，用于动画仿真
+                            </p>
+                            
+                            <!-- 规划船舶（本船） -->
+                            <details class="obstacle-section" open>
+                                <summary>🚢 规划船舶（本船）</summary>
+                                <div class="obstacle-content">
+                                    <div id="planned-ship-info" style="padding: 10px; background: #f8f9fa; border-radius: 4px; font-size: 12px; margin-bottom: 10px;">
+                                        <div style="color: #6c757d; text-align: center;">
+                                            请先在"航线规划"中完成航线规划，或从配置文件加载
+                                        </div>
+                                    </div>
+                                    <button id="load-route-config-btn" class="secondary-btn" style="width: 100%; margin-bottom: 10px; font-size: 12px;">📂 加载路径配置 (route_config.json)</button>
+                                    <input type="file" id="apf-route-file-input" accept=".json" style="display: none;">
+                                    <div class="form-group">
+                                        <label for="own-ship-speed">本船航速（节）：</label>
+                                        <input type="number" id="own-ship-speed" value="20" step="1" min="1" max="50" class="form-control">
+                                        <small style="color: #666; font-size: 11px;">本船沿规划路径的航行速度</small>
+                                    </div>
+                                </div>
+                            </details>
+                            
+                            <!-- 动态障碍船 -->
+                            <details class="obstacle-section">
+                                <summary>⚓ 动态障碍船</summary>
+                                <div class="obstacle-content">
+                                    <div id="dynamic-obstacles-list" class="obstacles-list">
+                                        <!-- 动态障碍船列表将动态添加到这里 -->
+                                    </div>
+                                    <button id="add-dynamic-obstacle-btn" class="add-btn">➕ 添加动态障碍船</button>
+                                </div>
+                            </details>
+                            
+                            <!-- APF参数 -->
+                            <details class="obstacle-section">
+                                <summary>⚙️ APF算法参数</summary>
+                                <div class="obstacle-content">
+                                    <div class="form-group">
+                                        <label for="apf-k-att">吸引力系数 (k_att)：</label>
+                                        <input type="number" id="apf-k-att" value="3.0" step="0.1" min="0.1" max="10" class="form-control">
+                                        <small style="color: #666; font-size: 11px;">推荐: 3.0</small>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="apf-k-rep">斥力系数 (k_rep)：</label>
+                                        <input type="number" id="apf-k-rep" value="25.0" step="1" min="1" max="100" class="form-control">
+                                        <small style="color: #666; font-size: 11px;">推荐: 25.0</small>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="apf-safe-distance">安全距离(度)：</label>
+                                        <input type="number" id="apf-safe-distance" value="0.06" step="0.01" min="0.01" max="0.2" class="form-control">
+                                        <small style="color: #666; font-size: 11px;">推荐: 0.06度 (≈6.7公里)</small>
+                                    </div>
+                                </div>
+                            </details>
+                            
+                            <!-- 操作按钮 -->
+                            <div class="apf-actions">
+                                <button id="clear-all-obstacles-btn" class="secondary-btn">🗑️ 清除所有</button>
+                                <button id="save-apf-config-btn" class="primary-btn">💾 保存配置</button>
+                            </div>
+                            
+                            <!-- 避碰演示 -->
+                            <details class="obstacle-section" style="margin-top: 15px;">
+                                <summary>
+                                    🎬 避碰演示
+                                    <span id="upload-route-config2-btn" style="margin-left: 5px; cursor: pointer; color: #007bff; font-size: 14px;" title="上传route_config2.json">·</span>
+                                    <span id="upload-route-config1-btn" style="margin-left: 5px; cursor: pointer; color: #28a745; font-size: 14px;" title="上传route_config.json">·</span>
+                                </summary>
+                                <input type="file" id="route-config2-file-input" accept=".json" style="display: none;">
+                                <input type="file" id="route-config1-file-input" accept=".json" style="display: none;">
+                                <div class="obstacle-content">
+                                    <p style="font-size: 11px; color: #666; margin-bottom: 10px;">
+                                        在 38.407004, 122.076746 位置演示船舶避碰场景
+                                    </p>
+                                    <div class="form-group">
+                                        <label for="demo-speed">演示倍速：</label>
+                                        <input type="number" id="demo-speed" value="200" step="50" min="50" max="1000" class="form-control">
+                                        <small style="color: #666; font-size: 11px;">演示动画的播放速度</small>
+                                    </div>
+                                    <div style="position: relative; width: 100%; margin-bottom: 8px;">
+                                        <button id="apply-avoid-btn" class="primary-btn" style="width: 100%; position: relative; display: block;">▶️ 开始避碰演示</button>
+                                    </div>
+                                    <div style="display: flex; gap: 8px; margin-bottom: 8px;">
+                                        <button id="start-apf-calculation-btn" class="primary-btn" style="flex: 1;">🧮 开始避碰计算</button>
+                                        <button id="clear-apf-trajectory-btn" class="secondary-btn" style="flex: 1;" disabled>🧹 清除避碰轨迹</button>
+                                    </div>
+                                    <div style="position: relative; width: 100%; margin-bottom: 8px;">
+                                        <textarea id="apf-calculation-result" readonly style="width: 100%; min-height: 300px; padding: 10px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; font-family: 'Courier New', monospace; background-color: #f8f9fa; resize: vertical;" placeholder="避碰计算结果将显示在这里..."></textarea>
+                                    </div>
+                                    <div style="position: relative; width: 100%; margin-bottom: 8px;">
+                                        <button id="stop-demo-btn" class="secondary-btn" style="width: 100%; position: relative; display: none;">⏹️ 停止演示</button>
+                                    </div>
+                                    <div style="position: relative; width: 100%; margin-bottom: 8px;">
+                                        <button id="reset-trajectory-btn" class="secondary-btn" style="width: 100%; position: relative; display: block;">🔄 重置轨迹</button>
+                                    </div>
+                                    <div id="avoid-result" style="display: none; margin-top: 10px; padding: 8px; background: #e8f5e9; border-radius: 4px; font-size: 11px;">
+                                        <div id="avoid-result-text"></div>
+                                    </div>
+                                </div>
+                            </details>
+                            
+                            <!-- 动态船舶动画控制 -->
+                            <details class="obstacle-section" style="margin-top: 15px;">
+                                <summary>🎬 动态船舶动画</summary>
+                                <div class="obstacle-content">
+                                    <div class="form-group">
+                                        <label for="voyage-distance">航程距离（海里）：</label>
+                                        <input type="number" id="voyage-distance" value="50" step="5" min="5" max="500" class="form-control">
+                                        <small style="color: #666; font-size: 11px;">每艘动态船的航行距离</small>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="time-scale">时间倍速：</label>
+                                        <input type="number" id="time-scale" value="100" step="10" min="1" max="1000" class="form-control">
+                                        <small style="color: #666; font-size: 11px;">1=实时，100=快100倍（推荐）</small>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>
+                                            <input type="checkbox" id="show-tracks" checked style="margin-right: 5px;">
+                                            显示航迹线（虚线）
+                                        </label>
+                                    </div>
+                                    <div class="animation-controls" style="display: flex; gap: 8px; margin-top: 10px;">
+                                        <button id="start-anim-btn" class="primary-btn" style="flex: 1;">▶️ 开始</button>
+                                        <button id="pause-anim-btn" class="secondary-btn" style="flex: 1;">⏸️ 暂停</button>
+                                        <button id="reset-anim-btn" class="secondary-btn" style="flex: 1;">🔄 重置</button>
+                                    </div>
+                                    <div id="anim-status" style="margin-top: 10px; padding: 10px; background: #f8f9fa; border-radius: 4px; font-size: 12px; border-left: 3px solid #007bff;">
+                                        <div style="font-weight: 600; margin-bottom: 5px;">状态: <span id="status-text">未开始</span></div>
+                                        <div id="ship-info" style="font-size: 11px; color: #666; line-height: 1.6;"></div>
+                                    </div>
+                                </div>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 航线规划下拉菜单 -->
+                <div class="dropdown-container">
+                    <button id="route-planner-toggle" class="dropdown-toggle">
+                        <span>🗺️ 航线规划</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </button>
+                    <div id="route-planner-panel" class="route-planner-panel dropdown-content">
+                        <div class="route-planner-content">
+                            <h3 style="margin-top: 0; color: #2c3e50;">船舶航线规划系统</h3>
+                            
+                            <!-- 模式选择 -->
+                            <div class="form-group">
+                                <label for="route-mode">规划模式：</label>
+                                <select id="route-mode" class="form-control">
+                                    <option value="normal">普通寻路 - A*最短路径</option>
+                                    <option value="line">沿线航行 - 沿经纬线航行</option>
+                                    <option value="coastal">沿岸航行 - 靠近海岸航行</option>
+                                </select>
+                            </div>
+                            
+                            <!-- 起点输入 -->
+                            <div class="form-group">
+                                <label>起点坐标：</label>
+                                <div class="coordinate-input">
+                                    <input type="number" id="start-lon" placeholder="经度" step="0.001" class="form-control half-width">
+                                    <input type="number" id="start-lat" placeholder="纬度" step="0.001" class="form-control half-width">
+                                </div>
+                                <button id="pick-start-btn" class="secondary-btn">从地图选择起点</button>
+                            </div>
+                            
+                            <!-- 终点输入 -->
+                            <div class="form-group">
+                                <label>终点坐标：</label>
+                                <div class="coordinate-input">
+                                    <input type="number" id="end-lon" placeholder="经度" step="0.001" class="form-control half-width">
+                                    <input type="number" id="end-lat" placeholder="纬度" step="0.001" class="form-control half-width">
+                                </div>
+                                <button id="pick-end-btn" class="secondary-btn">从地图选择终点</button>
+                            </div>
+                            
+                            <!-- 沿线航行的额外参数 -->
+                            <div id="line-mode-params" class="form-group" style="display: none;">
+                                <label for="line-direction">航行方向：</label>
+                                <select id="line-direction" class="form-control">
+                                    <option value="north">向北</option>
+                                    <option value="south">向南</option>
+                                    <option value="east">向东</option>
+                                    <option value="west">向西</option>
+                                </select>
+                                <label for="line-distance" style="margin-top: 10px;">航行距离(海里)：</label>
+                                <input type="number" id="line-distance" placeholder="输入距离" step="1" class="form-control">
+                            </div>
+                            
+                            <!-- 高级参数 -->
+                            <details class="advanced-options">
+                                <summary>
+                                    高级参数
+                                    <span id="export-route-btn" style="margin-left: 5px; cursor: pointer; color: #007bff; font-size: 14px;" title="导出路径">·</span>
+                                    <span id="import-route-btn" style="margin-left: 5px; cursor: pointer; color: #28a745; font-size: 14px;" title="导入路径">·</span>
+                                </summary>
+                                <input type="file" id="route-file-input" accept=".json" style="display: none;">
+                                <div class="form-group">
+                                    <label for="min-safe-depth">最小安全水深(米)：</label>
+                                    <input type="number" id="min-safe-depth" value="1" step="1" min="0" max="50" class="form-control">
+                                    <small style="color: #666; font-size: 11px;">推荐: 10-20米</small>
+                                </div>
+                                <div class="form-group">
+                                    <label for="min-shore-distance">最小离岸距离(海里)：</label>
+                                    <input type="number" id="min-shore-distance" value="0.1" step="0.1" min="0.1" max="10" class="form-control">
+                                    <small style="color: #666; font-size: 11px;">推荐: 0.5海里 (长距离), 1-2海里 (远洋安全)</small>
+                                </div>
+                                <div class="form-group">
+                                    <label for="grid-resolution">栅格分辨率(度)：</label>
+                                    <input type="number" id="grid-resolution" value="0.04" step="0.01" min="0.01" max="0.1" class="form-control">
+                                    <small style="color: #666; font-size: 11px;">推荐: 0.01度 (精确), 0.04度 (快速)</small>
+                                </div>
+                            </details>
+                            
+                            <!-- 操作按钮 -->
+                            <div class="route-actions">
+                                <button id="plan-route-btn" class="primary-btn">🧭 开始规划</button>
+                                <button id="quick-load-btn" style="flex: none; width: 20px; padding: 6px 0; font-size: 10px; opacity: 0.3; background: #6c757d; border: none; color: white; cursor: pointer; border-radius: 3px; margin-left: 3px;" title="...">∙</button>
+                                <button id="clear-route-btn" class="secondary-btn">🗑️ 清除路径</button>
+                            </div>
+                            
+                            <!-- 播放船舶动画 -->
+                            <div class="route-actions" style="margin-top: 10px; gap: 5px;">
+                                <button id="play-route-ship-btn" class="primary-btn" style="flex: 1; font-size: 11px;">▶️ 播放船舶</button>
+                                <button id="stop-route-ship-btn" class="secondary-btn" style="flex: 1; font-size: 11px; display: none;">⏹️ 停止</button>
+                            </div>
+                            <div class="form-group" style="margin-top: 8px;">
+                                <label for="route-ship-speed">播放倍速：</label>
+                                <input type="number" id="route-ship-speed" value="2000" step="50" min="50" max="5000" class="form-control">
+                                <small style="color: #666; font-size: 11px;">船舶动画的播放速度倍率</small>
+                            </div>
+                            
+                            <!-- 结果显示 -->
+                            <div id="route-result" class="route-result" style="display: none;">
+                                <h4>规划结果：</h4>
+                                <div id="route-info" class="route-info"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 数据展示下拉菜单 -->
+                <div class="dropdown-container">
+                    <button id="data-dropdown-toggle" class="dropdown-toggle">
+                        <span>数据测试</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </button>
+                <div id="data-display" class="data-display dropdown-content">
+                    <div class="data-tabs">
+                        <button class="tab-btn active" data-tab="vessels">船舶信息</button>
+                        <button class="tab-btn" data-tab="positions">位置数据</button>
+                        <button class="tab-btn" data-tab="alerts">报警信息</button>
+                        <button class="tab-btn" data-tab="playback">轨迹播放</button>
+                    </div>
+                    <div class="tab-content">
+                        <div id="vessels-content" class="tab-panel active">
+                        <div class="data-header">
+                            <h3>船舶列表</h3>
+                            <div class="data-controls">
+                                <button id="refresh-vessels-btn" class="control-btn">刷新数据</button>
+                                <div class="search-container">
+                                    <input type="text" id="vessel-search" placeholder="搜索船舶...">
+                                    <button id="search-vessel-btn" class="search-btn">搜索</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="vessels-table-container" class="table-container">
+                            <table id="vessels-table" class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>MMSI</th>
+                                        <th>船名</th>
+                                        <th>船舶类型</th>
+                                        <th>船长(米)</th>
+                                        <th>船宽(米)</th>
+                                        <th>创建时间</th>
+                                        <th>操作</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div id="alerts-content" class="tab-panel">
+                        <div class="data-header">
+                            <h3>船舶报警记录</h3>
+                            <div class="data-controls">
+                                <select id="alert-vessel-select" class="vessel-select">
+                                    <option value="">选择船舶</option>
+                                </select>
+                                <button id="refresh-alerts-btn" class="control-btn">刷新数据</button>
+                                <button id="clear-alerts-btn" class="control-btn">清除报警</button>
+                            </div>
+                        </div>
+                        <!-- 报警数据统计信息 -->
+                        <div id="alert-stats" class="position-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">总报警记录数:</span>
+                                <span id="total-alerts" class="stat-value">0</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">未处理报警数:</span>
+                                <span id="pending-alerts" class="stat-value">0</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">最新报警时间:</span>
+                                <span id="last-alert-time" class="stat-value">--</span>
+                            </div>
+                        </div>
+                        <div id="alerts-table-container" class="table-container">
+                            <table id="alerts-table" class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>MMSI</th>
+                                        <th>船舶名称</th>
+                                        <th>报警类型</th>
+                                        <th>报警标题</th>
+                                        <th>经度</th>
+                                        <th>纬度</th>
+                                        <th>时间戳</th>
+                                        <th>状态</th>
+                                        <th>操作</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div id="positions-content" class="tab-panel">
+                        <div class="data-header">
+                            <h3>船舶位置数据</h3>
+                            <div class="data-controls">
+                                <select id="position-vessel-select" class="vessel-select">
+                                    <option value="">选择船舶</option>
+                                </select>
+                                <button id="refresh-positions-btn" class="control-btn">刷新数据</button>
+                            </div>
+                        </div>
+                        
+                        <!-- 船舶位置数据统计信息 -->
+                        <div id="position-stats" class="position-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">总位置点数:</span>
+                                <span id="total-positions" class="stat-value">0</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">涉及船舶数量:</span>
+                                <span id="total-vessels" class="stat-value">0</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">最新更新时间:</span>
+                                <span id="last-update-time" class="stat-value">--</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">地图上显示的轨迹数:</span>
+                                <span id="map-track-count" class="stat-value">0</span>
+                            </div>
+                        </div>
+                        <div id="positions-table-container" class="table-container">
+                            <table id="positions-table" class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>MMSI</th>
+                                        <th>时间戳</th>
+                                        <th>经度</th>
+                                        <th>纬度</th>
+                                        <th>航速(节)</th>
+                                        <th>航向(度)</th>
+                                        <th>操作</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+                        <div id="playback-content" class="tab-panel">
+                            <div class="data-header">
+                                <h3>轨迹播放</h3>
+                            </div>
+                            <div class="playback-controls">
+                                <h4>选择船舶并控制轨迹播放</h4>
+                                <select id="playback-vessel-select" class="vessel-select">
+                                    <option value="">选择船舶</option>
+                                </select>
+                                <div style="display: flex; gap: 10px; margin-top: 10px;">
+                                    <button id="playback-play" class="control-btn">播放</button>
+                                    <button id="playback-pause" class="control-btn" disabled>暂停</button>
+                                    <button id="playback-reset" class="control-btn" disabled>重置</button>
+                                </div>
+                                <div class="playback-status">
+                                    <span id="playback-info">准备就绪</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main>
+        <!-- 地图容器 -->
+        <div id="map-container"></div>
+        
+        <!-- 鼠标坐标显示容器 -->
+        <div id="mouse-position" class="mouse-position">
+            坐标: ---, ---
+            <span id="scale-bar" style="margin-left: 15px; padding-left: 15px; border-left: 1px solid #ccc;">比例尺: --</span>
+        </div>
+        
+        <!-- 地图加载指示器 -->
+        <div id="loading-indicator" style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; padding: 20px; border-radius: 5px; box-shadow: 0 0 10px rgba(0,0,0,0.2); z-index: 2000;">
+            <div>加载海图数据中...</div>
+        </div>
+        
+        <!-- 点击信息显示容器 -->
+        <div id="click-info" class="click-info" style="display: none; position: absolute; background: rgba(255, 255, 255, 0.9); padding: 10px; border-radius: 5px; box-shadow: 0 2px 10px rgba(0,0,0,0.3); z-index: 2001; pointer-events: none;">
+            <div id="feature-details"></div>
+        </div>
+    </main>
+    
+    <!-- 底部区域 -->
+    <footer>
+        <div class="footer-content">
+            <p>舰艇学院项目--电子海图查看器</p>
+        </div>
+    </footer>
+
+    <!-- 引入OpenLayers的JS库 -->
+    <script src="https://cdn.jsdelivr.net/npm/ol@v8.2.0/dist/ol.js"></script>
+    
+    <!-- 引入我们自己的JS逻辑 -->
+    <script src="app.js"></script>
+    <!-- 报警信息功能 -->
+    <script src="alerts.js"></script>
+    <!-- 语音控制初始化 -->
+    <script src="voice_init.js"></script>
+    <!-- 语音控制功能 -->
+    <script src="voice.js"></script>
+    <!-- 测试脚本 -->
+    <script src="test_data.js"></script>
+</body>
+</html>

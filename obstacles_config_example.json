@@ -1,0 +1,36 @@
+{
+  "obstacles": {
+    "dynamic_ships": [
+      {
+        "id": 101,
+        "lon": 121.5,
+        "lat": 38.2,
+        "speed": 30.0,
+        "heading": 45.0
+      },
+      {
+        "id": 102,
+        "lon": 121.8,
+        "lat": 37.9,
+        "speed": 25.0,
+        "heading": 180.0
+      }
+    ],
+    "static_ships": [
+      {
+        "id": 1,
+        "lon": 121.3,
+        "lat": 37.5,
+        "size": 1.0
+      }
+    ],
+    "restricted_areas": [
+      {
+        "id": 1,
+        "center": [121.6, 38.0],
+        "radius": 0.05
+      }
+    ]
+  }
+}
+

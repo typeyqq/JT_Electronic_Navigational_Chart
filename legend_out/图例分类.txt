@@ -1,0 +1,190 @@
+# 电子海图图例分类
+# 根据 layerConfigurations 和 layerConfigurations2 整理
+# 格式：分类名称 > 图层ID > 图层中文名 > 对应图例文件名（如果有）
+
+================================
+一、航标与浮标类
+================================
+## 1.1 航标（Beacon）
+bcncar_merged > 航标 (Beacon Cardinal) > 引航标志  导标（Leading Mark  Daymark）DAYMAR（Daymark）  LNDMRK（Landmark）.png
+bcnlat_merged > 侧标 (Beacon Lateral) > 标桩BCNSPP.png
+bcnspp_merged > 特殊用途浮标 (Special Purpose Beacon) > 专用标（Special Purpose Mark）.png
+
+## 1.2 浮标（Buoy）
+boycar_merged > 方位浮标 (Cardinal Buoy) > 浮标（Buoy）类符号.png
+boyisd_merged > 孤立危险浮标 (Buoy Isolated Danger) > 浮标（Buoy）类符号.png
+boylat_merged > 侧面浮标 (Buoy Lateral) > 浮标BOYSPP.png
+boysaw_merged > 安全水域浮标 (Buoy Safe Water) > 浮标（Buoy）类符号.png
+boyspp_merged > 特殊用途浮标 (Special Purpose Buoy) > 浮标BOYSPP.png
+
+## 1.3 灯标与灯船
+lights_merged > 灯标 (Light) > LIGHTS.png
+litves_merged > 灯船 (Light Vessel) > 灯浮标（Light Buoy）或发光标志（Luminous Beacon）BOYLAT, BOYISD, BOYSPP.png
+topmar_merged > 顶标 (Topmark) > 大型浮标或灯浮标（Light buoy）.png
+
+================================
+二、航道与交通管理类
+================================
+## 2.1 航道
+fairwy_merged > 航道 (Fairway) > 航向引导标（Leading mark  Range mark）.png
+navlne_merged > 航行线 (Navigation Line)
+rectrc_merged > 推荐航道 (Recommended Track)
+rctlpt_merged > 推荐航迹点 (Recommended Track Point)
+
+## 2.2 交通分隔方案
+tselne_merged > 交通分隔线 (Traffic Separation Line) > 画在交通分隔线方案线里面tsslpt_merged.png
+tsezne_merged > 交通分隔区 (Traffic Separation Zone)
+ts_feb_merged > 交通分隔边界 (Traffic Separation Boundary)
+tssbnd_merged > 交通分隔方案边界 (TSS Boundary)
+tsslpt_merged > 交通分隔方案线 (TSS Line) > 画在交通分隔线方案线里面tsslpt_merged.png
+ts_pad_merged > 交通分隔方案填充区 (TSS Padding)
+istzne_merged > 分道通航区 (Inshore Traffic Zone)
+
+## 2.3 渡轮与锚地
+feryrt_merged > 渡轮航线 (Ferry Route)
+achare_merged > 锚地 (Anchorage Area) > 锚地（ACHARE）.png
+berths_merged > 泊位 (Berth)
+pilbop_merged > 引航浮标 (Pilot Boarding Place)
+
+================================
+三、危险与限制区域类
+================================
+## 3.1 危险区域
+hrbare_merged > 危险区域 (Hazard Area Base Rock)
+obstrn_merged > 障碍物 (Obstruction)
+uwtroc_merged > 水下岩石 (Underwater Rock)
+wrecks_merged > 沉船 (Wreck)
+unsare_merged > 不安全区域 (Unsurveyed Area)
+
+## 3.2 限制与警告区域
+resare_merged > 限制区 (Restricted Area) > 渔具分布区RESARE.png
+prcare_merged > 戒备区 (Precautionary Area) > 航行警示信息点或注意事项（Information  Caution area）CTNARE.png
+ctnare_merged > 谨慎区域 (Caution Area) > 警告或危险信息（Caution Area  Warning）CTNARE.png
+tesare_merged > 临时禁航区 (Temporary Exclusion Area) > 临时禁航区.png
+ospare_merged > 海洋保护区 (Offshore Production Area)
+
+================================
+四、水深与地形类
+================================
+## 4.1 水深
+depare_merged > 水深区 (Depth Area)
+depcnt_merged > 等深线 (Depth Contour)
+soundg_merged > 水深点 (Sounding)
+
+## 4.2 海底地形
+sbdare_merged > 海底区域 (Seabed Area)
+wattur_merged > 水流湍急区 (Water Turbulence) > 潮汐流（Tidal stream）或洋流（Current）.png
+wedklp_merged > 海藻 (Weed/Kelp)
+slotop_merged > 斜坡地形 (Slope Topography)
+morfac_merged > 形态特征 (Morphology Feature) > 弃锚点锚链标识（MORFAC）.png
+dmpgrd_merged > 倾倒场 (Dumping Ground)
+
+================================
+五、陆地与海岸类
+================================
+## 5.1 陆地
+lndare_merged > 陆地区域 (Land Area)
+lndrgn_merged > 陆地区域 (Land Region)
+lndelv_merged > 陆地高程 (Land Elevation)
+
+## 5.2 海岸线与建筑
+coalne_merged > 海岸线 (Coastline)
+slcons_merged > 海岸线建筑 (Shoreline Construction)
+causwy_merged > 堤道 (Causeway)
+dykcon_merged > 堤坝构筑物 (Dyke Construction) > 地貌特征界线（如堤坝、陆地分界、悬崖）。.png
+damcon_merged > 大坝 (Dam)
+
+## 5.3 地标建筑
+lndmrk_merged > 地标 (Landmark) > 显著陆地地标LNDMRK（Landmark）.png
+buaare_merged > 建筑物区域 (Built-up Area) > 重要地标（Landmark）或塔状结构（Tower）.png
+buisgl_merged > 显著建筑物 (Building Single) > 宗教建筑（Religious building）.png
+
+================================
+六、设施与构筑物类
+================================
+## 6.1 港口设施
+drydoc_merged > 干船坞 (Dry Dock)
+flodoc_merged > 浮船坞 (Floating Dock)
+gatcon_merged > 闸门 (Gate)
+ponton_merged > 浮桥/浮筒 (Pontoon)
+
+## 6.2 交通设施
+bridge_merged > 桥梁 (Bridge) > 桥梁、栈桥或栈道结构（Bridge  Jetty  Pier）BRIDGE, JETTY, PIER.png
+railwy_merged > 铁路 (Railway)
+roadwy_merged > 道路 (Roadway)
+tunnel_merged > 隧道 (Tunnel)
+pylons_merged > 桥塔/桥墩 (Pylon)
+
+## 6.3 海上设施
+ofsplf_merged > 海上平台 (Offshore Platform)
+pipsol_merged > 管道海上段 (Pipeline Submarine) > 管道（Pipeline） 或 输油输气线（PIPSOL, PIPGAS）.png
+cblsub_merged > 水下缆线 (Cable Submarine) > 海底电缆（Submarine cable）.png
+cblare_merged > 电缆区域 (Cable Area)
+convyr_merged > 传送带 (Conveyor)
+siltnk_merged > 筒仓/储罐 (Silo Tank)
+
+================================
+七、渔业与养殖类
+================================
+fshfac_merged > 渔业设施 (Fishing Facility) > 系泊设施（FSHFAC）.png
+marcul_merged > 海洋养殖 (Marine Culture) > 渔区FSHFAC.png
+prdare_merged > 生产区 (Production Area) > 渔区或渔具位置.png
+
+================================
+八、导航与通信类
+================================
+## 8.1 雷达与无线电
+radsta_merged > 雷达站 (Radar Station) > 无线电导航  雷达站点（Radio or Radar Station）RADSTA（Radar Station）  RSCSTA（Radio Station）.png
+rdosta_merged > 无线电台 (Radio Station) > 雷达反射器（RDOSTA）.png
+rtpbcn_merged > 径向标 (Radar Transponder Beacon / Racon) > RACON（雷达应答器）.png
+rdocal_merged > 无线电呼叫区 (Radio Calling) > 雷达或AIS信号发射点信息.png
+
+## 8.2 信号站
+sistat_merged > 信号站 (Signal Station)
+sistaw_merged > 信号站警告 (Signal Station Warning)
+fogsig_merged > 雾号 (Fog Signal)
+
+================================
+九、自然地理类
+================================
+seaare_merged > 海域 (Sea Area)
+rivers_merged > 河流 (River)
+lakare_merged > 湖泊 (Lake)
+canals_merged > 运河 (Canals)
+forstc_merged > 森林区 (Forest Area)
+
+================================
+十、特殊功能类（船舶相关）
+================================
+vessel_trajectory > 船舶轨迹 (Vessel Trajectory) > 流向或运动方向单箭头是水流方向.png
+cities_layer > 港口城市 (Port Cities)
+islands_layer > 岛屿 (Islands)
+
+================================
+十一、元数据与系统类
+================================
+m_covr_merged > 覆盖范围 (Coverage Area)
+m_npub_merged > 航海通告 (Notice to Mariners Information) > 信息区INFARE.png
+m_nsys_merged > 导航系统 (Navigational System of Marks)
+m_qual_merged > 测深质量 (Quality of Data)
+magvar_merged > 磁偏角 (Magnetic Variation)
+ctrpnt_merged > 控制点 (Control Point)
+fnclne_merged > 围栏线 (Fence Line)
+
+================================
+备注：
+1. 部分图层在 layerConfigurations（底图）中被注释，仅在 layerConfigurations2（非底图）中启用
+2. 图例文件名过长的已标注，建议在显示时使用简短名称
+3. 潮流相关图例：
+   - 潮流往复方向（Reversing tidal stream）TIDCUR.png
+   - 潮流往复方向（TIDCUR）.png
+4. 其他未匹配图例：
+   - 禁止捕捞区FSHGRD.png
+   - 海底管线出入口  管道设施（Pipeline Area or Terminal）.png
+   - 测绘基准点（Survey control point）.png
+   - 飞机航标或水上飞机基地（AIRARE）.png
+   - 删除、取消、废弃的物标（Object Removed  Disused）DISMAR, REMARC.png
+   - 雷达反射器  无线电导航设施中心（Radar Reflector  Radio Station）RADRFL, RADSTA.png
+   - 无线电导航范围  雷达覆盖边界（Radar  Radio Range Limit）RADRFL、RSCSTA.png
+   - 四种颜色扇形（红、黄、紫、绿）代表不同方位灯光特征.png（灯光扇区）
+

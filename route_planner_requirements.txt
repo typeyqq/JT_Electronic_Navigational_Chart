@@ -1,0 +1,8 @@
+Flask==3.0.0
+Flask-CORS==4.0.0
+requests==2.31.0
+shapely==2.0.2
+mercantile==1.2.1
+mapbox-vector-tile==2.0.1
+protobuf==4.25.1
+
